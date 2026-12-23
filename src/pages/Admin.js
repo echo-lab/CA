@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
+import { bookInfo } from '../Book/Books.js';
 
 // Study admin: roster management and log browsing. Gated by the shared
 // ADMIN_TOKEN the server holds; the token lives in sessionStorage so it is gone
@@ -50,12 +51,97 @@ function FilterRow({ label, options, picked, onToggle }) {
   );
 }
 
+const DAYS_SHOWN = 14;
+const bookTitle = (id) => bookInfo.find((b) => String(b.id) === String(id))?.title || `Book ${id}`;
+
+function BookCircle({ bookId, finished, title }) {
+  return (
+    <span
+      role="img" title={title}
+      aria-label={`Book ${bookId}, ${finished ? 'finished' : 'started, not finished'}`}
+      style={{
+        display: 'inline-block', width: 22, height: 22, lineHeight: '22px', borderRadius: '50%',
+        margin: 1, textAlign: 'center', fontSize: 12, fontWeight: 600,
+        background: finished ? '#198754' : '#ffc107', color: finished ? '#fff' : '#000',
+      }}
+    >{bookId}</span>
+  );
+}
+
+// One row per participant, one column per day, one circle per book opened that day.
+function DailyReading({ roster, progress, th, td }) {
+  const [daysBack, setDaysBack] = useState(0);
+  // setDate rather than subtracting 24h, so a DST change cannot skip or repeat a day.
+  const days = Array.from({ length: DAYS_SHOWN }, (_, i) => {
+    const d = new Date();
+    d.setHours(12, 0, 0, 0);
+    d.setDate(d.getDate() - daysBack - (DAYS_SHOWN - 1 - i));
+    return d;
+  });
+
+  return (
+    <>
+      <h3 style={{ marginTop: 36 }}>Daily reading</h3>
+      <div style={{ fontSize: 13, marginBottom: 8 }}>
+        <div><BookCircle bookId="#" finished /> finished <BookCircle bookId="#" finished={false} /> started, not finished &nbsp;– not opened</div>
+        {bookInfo.map((b) => <div key={b.id}>{b.id}: {b.title}</div>)}
+      </div>
+      <button className="btn btn-sm btn-outline-secondary" style={{ marginRight: 8 }}
+        onClick={() => setDaysBack(daysBack + DAYS_SHOWN)}>Earlier</button>
+      <button className="btn btn-sm btn-outline-secondary" disabled={daysBack === 0}
+        onClick={() => setDaysBack(daysBack - DAYS_SHOWN)}>Later</button>
+      <div style={{ overflowX: 'auto', marginTop: 8 }}>
+        <table style={{ width: '100%', borderCollapse: 'collapse' }}>
+          <thead><tr>
+            <th style={th}>Participant</th>
+            {days.map((d) => (
+              <th key={d.toDateString()} style={{ ...th, textAlign: 'center' }}>
+                {d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}
+              </th>
+            ))}
+            <th style={th}>Finished</th>
+          </tr></thead>
+          <tbody>
+            {roster.map((r) => {
+              const id = r?.user_id ?? r;
+              const byDay = days.map((d) => (progress[id] || [])
+                .filter((s) => new Date(s.startedAt).toDateString() === d.toDateString()));
+              return (
+                <tr key={id}>
+                  <td style={td}>{id}</td>
+                  {byDay.map((sessions, i) => (
+                    <td key={days[i].toDateString()} style={{ ...td, textAlign: 'center' }}>
+                      {sessions.length === 0 ? '–' : [...new Set(sessions.map((s) => s.bookId))].sort().map((bookId) => {
+                        const opened = sessions.filter((s) => s.bookId === bookId);
+                        const lines = opened.map((s) =>
+                          `${new Date(s.startedAt).toLocaleTimeString()} – ${s.finished ? 'finished' : 'not finished'}`);
+                        return (
+                          <BookCircle key={bookId} bookId={bookId} finished={opened.some((s) => s.finished)}
+                            title={[bookTitle(bookId), ...lines].join('\n')} />
+                        );
+                      })}
+                    </td>
+                  ))}
+                  <td style={{ ...td, whiteSpace: 'nowrap' }}>
+                    {byDay.filter((sessions) => sessions.some((s) => s.finished)).length} of {DAYS_SHOWN} days
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </>
+  );
+}
+
 export default function Admin() {
   const [token, setToken] = useState(readToken);
   const [authed, setAuthed] = useState(false);
   const [tokenInput, setTokenInput] = useState('');
   const [roster, setRoster] = useState([]);
   const [files, setFiles] = useState([]);
+  const [progress, setProgress] = useState(null);
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [newRow, setNewRow] = useState({ user_id: '', parent: '', child: '', 'parent-figure': '' });
@@ -81,6 +167,10 @@ export default function Admin() {
       setRoster(p.participants || []);
       setFiles(l.files || []);
       setError('');
+      // On its own, so a failure here still leaves the roster and logs usable.
+      // null hides the table: stale or empty circles would read as missed days.
+      setProgress(null);
+      setProgress((await api('/api/admin/progress')).progress || {});
     } catch (err) {
       setError(err.message);
     } finally {
@@ -107,7 +197,7 @@ export default function Admin() {
     setTokenInput('');
   };
 
-  const signOut = () => { dropToken(); setToken(''); setAuthed(false); setRoster([]); setFiles([]); };
+  const signOut = () => { dropToken(); setToken(''); setAuthed(false); setRoster([]); setFiles([]); setProgress(null); };
 
   const addParticipant = async (e) => {
     e.preventDefault();
@@ -220,6 +310,8 @@ export default function Admin() {
         ))}
         <button className="btn btn-primary" type="submit">Add</button>
       </form>
+
+      {progress && <DailyReading roster={roster} progress={progress} th={th} td={td} />}
 
       <h3 style={{ marginTop: 36 }}>Combined exports</h3>
       {['events', 'transcript', 'questions'].map((s) => (

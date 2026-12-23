@@ -8,6 +8,7 @@ const fs = require('fs');
 const path = require('path');
 const participants = require('../lib/participants');
 const { requireAdmin } = require('../lib/adminAuth');
+const { bookEnds, summarizeSession } = require('../lib/progress');
 
 const router = express.Router();
 const { LOGS_DIR, normalizeId, readRoster, writeRoster } = participants;
@@ -68,6 +69,27 @@ router.delete('/api/admin/participants/:id', (req, res) => {
         res.json({ removed: req.params.id, logsKept: true, participants: kept });
     } catch (err) {
         res.status(500).json({ message: `Could not update the roster: ${err.message}` });
+    }
+});
+
+// Every reading session per roster participant: which book, when, and whether the
+// last line was reached. The page groups these by day in the viewer's time zone.
+// ponytail: rereads every event file per request; cache by mtime if it gets slow.
+router.get('/api/admin/progress', (req, res) => {
+    try {
+        const ends = bookEnds();
+        const eventFiles = participants.collectLogFiles((name) => /^session_.*_events\.csv$/.test(name));
+        const progress = {};
+        for (const r of readRoster()) {
+            const id = typeof r === 'string' ? r : r?.user_id;
+            if (!id) continue;
+            progress[id] = participants.filterToParticipant(eventFiles, id)
+                .map((f) => summarizeSession(fs.readFileSync(f, 'utf8'), ends))
+                .filter(Boolean);
+        }
+        res.json({ progress });
+    } catch (err) {
+        res.status(500).json({ message: `Could not read reading progress: ${err.message}` });
     }
 });
 

@@ -81,3 +81,4 @@ router.post('/synthesize', async (req, res) => {
 });
 
 module.exports = router;
+module.exports.loadBookData = loadBookData;

@@ -142,4 +142,4 @@ function concatBodies(files) {
     return bodies.join('');
 }
 
-module.exports = { escape, appendRows, upsertRow, concatBodies };
+module.exports = { escape, parseCsv, appendRows, upsertRow, concatBodies };
