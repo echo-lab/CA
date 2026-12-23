@@ -1,0 +1,97 @@
+{
+  "createdAt": 1786504619075,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          205,
+          545,
+          969,
+          985
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          456,
+          17,
+          725,
+          345
+        ]
+      },
+      {
+        "label": "Clara's first blue flower pot",
+        "box_2d": [
+          634,
+          40,
+          823,
+          177
+        ]
+      },
+      {
+        "label": "Clara's first orange flower pot",
+        "box_2d": [
+          634,
+          188,
+          824,
+          327
+        ]
+      },
+      {
+        "label": "Clara's second blue flower pot",
+        "box_2d": [
+          634,
+          337,
+          823,
+          477
+        ]
+      },
+      {
+        "label": "Clara's second orange flower pot",
+        "box_2d": [
+          634,
+          487,
+          824,
+          624
+        ]
+      },
+      {
+        "label": "Zoe's thought bubble",
+        "box_2d": [
+          15,
+          25,
+          417,
+          625
+        ]
+      },
+      {
+        "label": "Yellow flowers in Zoe's thought bubble",
+        "box_2d": [
+          28,
+          62,
+          386,
+          597
+        ]
+      },
+      {
+        "label": "Zoe's bunny slippers",
+        "box_2d": [
+          823,
+          613,
+          969,
+          883
+        ]
+      },
+      {
+        "label": "Drawing of Zoe and Clara",
+        "box_2d": [
+          176,
+          760,
+          409,
+          960
+        ]
+      }
+    ]
+  }
+}

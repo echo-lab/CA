@@ -1,5 +1,5 @@
 {
-  "createdAt": 1787443479573,
+  "createdAt": 1797018582361,
   "book": "1",
   "page": "6",
   "data": {
@@ -7,136 +7,46 @@
       {
         "label": "Zoe - large red parrot with black and white beak",
         "box_2d": [
-          13,
-          193,
-          534,
-          745
+          0,
+          20,
+          520,
+          990
         ]
       },
       {
-        "label": "Clara - small green chameleon with purple eyelids, on the table",
+        "label": "Clara - small green chameleon on the table",
         "box_2d": [
-          649,
-          738,
-          866,
-          985
-        ]
-      },
-      {
-        "label": "hat - large striped party hat, top row left",
-        "box_2d": [
-          458,
-          51,
-          675,
-          223
-        ]
-      },
-      {
-        "label": "hat - large striped party hat, top row center",
-        "box_2d": [
-          470,
-          296,
-          687,
-          426
-        ]
-      },
-      {
-        "label": "hat - small striped party hat, top row right",
-        "box_2d": [
-          561,
-          678,
-          686,
-          761
-        ]
-      },
-      {
-        "label": "hat - small striped party hat, top row right",
-        "box_2d": [
-          800,
-          239,
-          925,
-          322
-        ]
-      },
-      {
-        "label": "hat - small striped party hat, top row right",
-        "box_2d": [
-          552,
-          218,
-          677,
-          301
-        ]
-      },
-      {
-        "label": "hat - small striped party hat, top row right",
-        "box_2d": [
-          559,
-          449,
-          684,
-          532
-        ]
-      },
-      {
-        "label": "hat - large striped party hat, bottom row left",
-        "box_2d": [
+          650,
           720,
-          113,
-          932,
-          234
+          910,
+          990
         ]
       },
       {
-        "label": "hat - large striped party hat, bottom row left",
+        "label": "party hats - group of green and purple striped hats on the table",
         "box_2d": [
-          486,
-          536,
-          695,
-          651
+          440,
+          10,
+          980,
+          850
         ]
       },
       {
-        "label": "hat - large striped party hat, bottom row left",
+        "label": "plates - stack of orange plates on the left background",
         "box_2d": [
-          724,
-          557,
-          927,
-          686
+          300,
+          0,
+          480,
+          200
         ]
       },
       {
-        "label": "hat - large striped party hat, bottom row left",
+        "label": "plates - stack of purple and green plates on the right background",
         "box_2d": [
-          730,
-          328,
-          931,
-          460
-        ]
-      },
-      {
-        "label": "hat - small striped party hat, bottom row center",
-        "box_2d": [
-          809,
-          452,
-          946,
-          577
-        ]
-      },
-      {
-        "label": "hat - small striped party hat, bottom row right",
-        "box_2d": [
-          813,
-          685,
-          949,
-          800
-        ]
-      },
-      {
-        "label": "plates - stack of purple and green plates in a box",
-        "box_2d": [
-          379,
-          790,
-          530,
-          966
+          370,
+          720,
+          460,
+          850
         ]
       }
     ]

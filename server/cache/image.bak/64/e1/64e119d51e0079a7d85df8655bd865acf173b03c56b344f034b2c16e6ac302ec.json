@@ -1,0 +1,61 @@
+{
+  "createdAt": 1786504706853,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          1,
+          240,
+          998,
+          680
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          340,
+          670,
+          890,
+          999
+        ]
+      },
+      {
+        "label": "sweet treat blanket",
+        "box_2d": [
+          290,
+          380,
+          790,
+          800
+        ]
+      },
+      {
+        "label": "Zoe's sleep mask",
+        "box_2d": [
+          25,
+          305,
+          190,
+          520
+        ]
+      },
+      {
+        "label": "Clara's blanket",
+        "box_2d": [
+          580,
+          530,
+          999,
+          999
+        ]
+      },
+      {
+        "label": "pink bunny",
+        "box_2d": [
+          780,
+          800,
+          940,
+          910
+        ]
+      }
+    ]
+  }
+}

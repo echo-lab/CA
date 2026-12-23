@@ -1,0 +1,226 @@
+{
+  "createdAt": 1777923256255,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          305,
+          235,
+          785,
+          465
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          812,
+          608,
+          922,
+          138,
+          138
+        ]
+      },
+      {
+        "label": "Zoe's beaded necklace",
+        "box_2d": [
+          530,
+          290,
+          600,
+          130,
+          30
+        ]
+      },
+      {
+        "label": "Zoe's feathered hat",
+        "box_2d": [
+          460,
+          270,
+          580,
+          100,
+          100
+        ]
+      },
+      {
+        "label": "String of lights",
+        "box_2d": [
+          45,
+          120,
+          100,
+          770,
+          55
+        ]
+      },
+      {
+        "label": "Book stack (under Zoe)",
+        "box_2d": [
+          640,
+          400,
+          770,
+          286,
+          146
+        ]
+      },
+      {
+        "label": "Book stack (red, bottom left)",
+        "box_2d": [
+          826,
+          303,
+          899,
+          109,
+          73
+        ]
+      },
+      {
+        "label": "Book stack (blue and orange, bottom left)",
+        "box_2d": [
+          810,
+          169,
+          874,
+          112,
+          64
+        ]
+      },
+      {
+        "label": "Book (green, bottom left)",
+        "box_2d": [
+          810,
+          48,
+          868,
+          102,
+          58
+        ]
+      },
+      {
+        "label": "Open book",
+        "box_2d": [
+          810,
+          485,
+          918,
+          125,
+          108
+        ]
+      },
+      {
+        "label": "Book (purple, near Clara)",
+        "box_2d": [
+          848,
+          680,
+          908,
+          90,
+          60
+        ]
+      },
+      {
+        "label": "Book stack (tall, right)",
+        "box_2d": [
+          712,
+          850,
+          922,
+          101,
+          209
+        ]
+      },
+      {
+        "label": "Pink hat",
+        "box_2d": [
+          280,
+          360,
+          390,
+          75,
+          110
+        ]
+      },
+      {
+        "label": "Blue hat",
+        "box_2d": [
+          290,
+          690,
+          360,
+          60,
+          70
+        ]
+      },
+      {
+        "label": "Red ribbon",
+        "box_2d": [
+          400,
+          800,
+          460,
+          50,
+          60
+        ]
+      },
+      {
+        "label": "Beaded necklace (multicolored, scattered 1)",
+        "box_2d": [
+          470,
+          620,
+          560,
+          160,
+          90
+        ]
+      },
+      {
+        "label": "Beaded necklace (multicolored, scattered 2)",
+        "box_2d": [
+          590,
+          660,
+          680,
+          110,
+          90
+        ]
+      },
+      {
+        "label": "Pile of beads (in red cloth)",
+        "box_2d": [
+          490,
+          470,
+          540,
+          90,
+          50
+        ]
+      },
+      {
+        "label": "Small blue chair",
+        "box_2d": [
+          680,
+          470,
+          760,
+          60,
+          80
+        ]
+      },
+      {
+        "label": "Empty white box",
+        "box_2d": [
+          440,
+          580,
+          510,
+          90,
+          70
+        ]
+      },
+      {
+        "label": "Beaded necklace (multicolored, scattered)",
+        "box_2d": [
+          530,
+          640,
+          640,
+          210,
+          130
+        ]
+      },
+      {
+        "label": "Pile of beads",
+        "box_2d": [
+          490,
+          470,
+          540,
+          90,
+          50
+        ]
+      }
+    ]
+  }
+}

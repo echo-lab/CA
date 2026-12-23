@@ -1,0 +1,88 @@
+{
+  "createdAt": 1785771538287,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          27,
+          198,
+          605,
+          686
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          367,
+          735,
+          641,
+          955
+        ]
+      },
+      {
+        "label": "table",
+        "box_2d": [
+          520,
+          0,
+          1000,
+          1000
+        ]
+      },
+      {
+        "label": "large party hat",
+        "box_2d": [
+          477,
+          111,
+          699,
+          290
+        ]
+      },
+      {
+        "label": "small party hat",
+        "box_2d": [
+          742,
+          202,
+          890,
+          332
+        ]
+      },
+      {
+        "label": "purple plate",
+        "box_2d": [
+          554,
+          111,
+          604,
+          291
+        ]
+      },
+      {
+        "label": "green plate",
+        "box_2d": [
+          555,
+          337,
+          604,
+          519
+        ]
+      },
+      {
+        "label": "Zoe's sad face",
+        "box_2d": [
+          174,
+          350,
+          421,
+          593
+        ]
+      },
+      {
+        "label": "Clara's gesturing hand",
+        "box_2d": [
+          420,
+          735,
+          504,
+          809
+        ]
+      }
+    ]
+  }
+}

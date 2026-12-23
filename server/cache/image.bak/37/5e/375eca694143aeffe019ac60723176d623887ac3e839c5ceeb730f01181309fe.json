@@ -1,0 +1,79 @@
+{
+  "createdAt": 1785771533730,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          117,
+          0,
+          1000,
+          714
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          507,
+          683,
+          924,
+          972
+        ]
+      },
+      {
+        "label": "red circle balloon 1",
+        "box_2d": [
+          20,
+          140,
+          194,
+          298
+        ]
+      },
+      {
+        "label": "yellow star balloon 1",
+        "box_2d": [
+          12,
+          35,
+          176,
+          180
+        ]
+      },
+      {
+        "label": "yellow star balloon 2",
+        "box_2d": [
+          11,
+          321,
+          176,
+          462
+        ]
+      },
+      {
+        "label": "yellow star balloon 3",
+        "box_2d": [
+          11,
+          458,
+          175,
+          600
+        ]
+      },
+      {
+        "label": "yellow star balloon 4",
+        "box_2d": [
+          13,
+          681,
+          175,
+          822
+        ]
+      },
+      {
+        "label": "red circle balloon 2",
+        "box_2d": [
+          19,
+          821,
+          193,
+          977
+        ]
+      }
+    ]
+  }
+}

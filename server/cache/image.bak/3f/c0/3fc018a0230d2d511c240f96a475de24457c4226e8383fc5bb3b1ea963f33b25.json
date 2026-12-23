@@ -1,0 +1,160 @@
+{
+  "createdAt": 1780320947944,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          292,
+          12,
+          999,
+          929
+        ]
+      },
+      {
+        "label": "child's drawing",
+        "box_2d": [
+          78,
+          42,
+          444,
+          250
+        ]
+      },
+      {
+        "label": "basket of blocks",
+        "box_2d": [
+          284,
+          153,
+          502,
+          313
+        ]
+      },
+      {
+        "label": "books stack 1",
+        "box_2d": [
+          506,
+          128,
+          563,
+          203
+        ]
+      },
+      {
+        "label": "books stack 2",
+        "box_2d": [
+          426,
+          276,
+          497,
+          332
+        ]
+      },
+      {
+        "label": "books stack 3",
+        "box_2d": [
+          455,
+          331,
+          560,
+          428
+        ]
+      },
+      {
+        "label": "curtains",
+        "box_2d": [
+          15,
+          307,
+          401,
+          663
+        ]
+      },
+      {
+        "label": "curtain rod",
+        "box_2d": [
+          12,
+          306,
+          60,
+          665
+        ]
+      },
+      {
+        "label": "sleeping bag 1",
+        "box_2d": [
+          343,
+          279,
+          615,
+          513
+        ]
+      },
+      {
+        "label": "sleeping bag 2",
+        "box_2d": [
+          339,
+          482,
+          609,
+          706
+        ]
+      },
+      {
+        "label": "stuffed rabbit",
+        "box_2d": [
+          399,
+          574,
+          460,
+          659
+        ]
+      },
+      {
+        "label": "armchair",
+        "box_2d": [
+          137,
+          727,
+          440,
+          970
+        ]
+      },
+      {
+        "label": "armchair pillow",
+        "box_2d": [
+          397,
+          663,
+          532,
+          755
+        ]
+      },
+      {
+        "label": "knitted blanket/rug",
+        "box_2d": [
+          430,
+          756,
+          603,
+          946
+        ]
+      },
+      {
+        "label": "yellow bag",
+        "box_2d": [
+          612,
+          597,
+          868,
+          856
+        ]
+      },
+      {
+        "label": "small striped blanket",
+        "box_2d": [
+          672,
+          650,
+          937,
+          989
+        ]
+      },
+      {
+        "label": "teddy bear",
+        "box_2d": [
+          704,
+          915,
+          746,
+          959
+        ]
+      }
+    ]
+  }
+}

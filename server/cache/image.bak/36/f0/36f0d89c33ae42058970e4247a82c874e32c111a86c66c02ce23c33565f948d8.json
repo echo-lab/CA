@@ -1,0 +1,97 @@
+{
+  "createdAt": 1786505846326,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          243,
+          302,
+          818,
+          701
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          121,
+          187,
+          422,
+          334
+        ]
+      },
+      {
+        "label": "red cushion",
+        "box_2d": [
+          663,
+          681,
+          837,
+          917
+        ]
+      },
+      {
+        "label": "purple cushion",
+        "box_2d": [
+          672,
+          221,
+          844,
+          452
+        ]
+      },
+      {
+        "label": "green cushion",
+        "box_2d": [
+          462,
+          78,
+          602,
+          312
+        ]
+      },
+      {
+        "label": "orange cushion",
+        "box_2d": [
+          52,
+          341,
+          241,
+          571
+        ]
+      },
+      {
+        "label": "red block",
+        "box_2d": [
+          822,
+          790,
+          891,
+          850
+        ]
+      },
+      {
+        "label": "blue block",
+        "box_2d": [
+          471,
+          871,
+          541,
+          941
+        ]
+      },
+      {
+        "label": "green block",
+        "box_2d": [
+          0,
+          200,
+          100,
+          270
+        ]
+      },
+      {
+        "label": "pink block",
+        "box_2d": [
+          322,
+          11,
+          391,
+          81
+        ]
+      }
+    ]
+  }
+}

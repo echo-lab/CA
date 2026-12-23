@@ -1,0 +1,97 @@
+{
+  "createdAt": 1786505460944,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          119,
+          430,
+          542,
+          903
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          513,
+          158,
+          905,
+          338
+        ]
+      },
+      {
+        "label": "Play table",
+        "box_2d": [
+          440,
+          287,
+          808,
+          892
+        ]
+      },
+      {
+        "label": "Toy train",
+        "box_2d": [
+          455,
+          597,
+          529,
+          747
+        ]
+      },
+      {
+        "label": "Building blocks",
+        "box_2d": [
+          470,
+          408,
+          560,
+          720
+        ]
+      },
+      {
+        "label": "Bookshelves",
+        "box_2d": [
+          34,
+          293,
+          444,
+          990
+        ]
+      },
+      {
+        "label": "Books (under left side of table)",
+        "box_2d": [
+          718,
+          308,
+          804,
+          400
+        ]
+      },
+      {
+        "label": "Books (under right side of table)",
+        "box_2d": [
+          705,
+          770,
+          806,
+          885
+        ]
+      },
+      {
+        "label": "Fairy lights",
+        "box_2d": [
+          165,
+          0,
+          240,
+          430
+        ]
+      },
+      {
+        "label": "Stack of books (right floor)",
+        "box_2d": [
+          324,
+          874,
+          402,
+          946
+        ]
+      }
+    ]
+  }
+}

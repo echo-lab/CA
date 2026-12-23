@@ -1,52 +1,52 @@
 {
-  "createdAt": 1787350644568,
+  "createdAt": 1797018564180,
   "book": "1",
   "page": "4",
   "data": {
     "tags": [
       {
-        "label": "Zoe - large red parrot with wings spread",
+        "label": "Zoe - large red parrot with outstretched wings",
         "box_2d": [
-          108,
-          178,
-          878,
-          869
+          78,
+          97,
+          943,
+          868
         ]
       },
       {
-        "label": "Clara - small green chameleon looking down sadly",
+        "label": "Clara - small green chameleon looking sad on the floor",
         "box_2d": [
-          638,
-          739,
-          836,
-          920
+          561,
+          721,
+          801,
+          969
         ]
       },
       {
-        "label": "wall streamers - purple and green strips taped to the wall",
+        "label": "pattern - purple and green strips of paper taped to the wall",
         "box_2d": [
-          32,
-          141,
-          488,
-          889
+          37,
+          35,
+          485,
+          965
         ]
       },
       {
-        "label": "floor streamers - purple and green strips scattered on the floor",
+        "label": "floor - messy with green and purple paper strips",
         "box_2d": [
-          479,
+          468,
           0,
-          930,
-          999
+          1000,
+          1000
         ]
       },
       {
-        "label": "tape - silver strips holding the wall streamers",
+        "label": "chalkboard - dark green board with a wooden frame",
         "box_2d": [
-          21,
-          132,
-          110,
-          914
+          0,
+          273,
+          325,
+          714
         ]
       }
     ]

@@ -1,0 +1,97 @@
+{
+  "createdAt": 1780320869876,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          90,
+          31,
+          650,
+          401
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          433,
+          672,
+          808,
+          936
+        ]
+      },
+      {
+        "label": "Zoe's sleeping bag",
+        "box_2d": [
+          440,
+          290,
+          786,
+          520
+        ]
+      },
+      {
+        "label": "Clara's sleeping bag",
+        "box_2d": [
+          404,
+          532,
+          810,
+          804
+        ]
+      },
+      {
+        "label": "teddy bear",
+        "box_2d": [
+          317,
+          196,
+          381,
+          252
+        ]
+      },
+      {
+        "label": "pink bunny toy",
+        "box_2d": [
+          470,
+          319,
+          574,
+          385
+        ]
+      },
+      {
+        "label": "pink bunny toy",
+        "box_2d": [
+          447,
+          361,
+          563,
+          426
+        ]
+      },
+      {
+        "label": "window",
+        "box_2d": [
+          0,
+          408,
+          417,
+          830
+        ]
+      },
+      {
+        "label": "left curtain",
+        "box_2d": [
+          0,
+          0,
+          420,
+          405
+        ]
+      },
+      {
+        "label": "right curtain",
+        "box_2d": [
+          0,
+          831,
+          420,
+          1000
+        ]
+      }
+    ]
+  }
+}

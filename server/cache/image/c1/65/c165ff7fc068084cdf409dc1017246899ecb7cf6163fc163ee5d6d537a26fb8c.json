@@ -1,97 +1,128 @@
 {
-  "createdAt": 1787351562612,
+  "createdAt": 1797018001057,
   "book": "2",
   "page": "3",
   "data": {
     "tags": [
       {
-        "label": "Zoe - large red parrot with colorful feathers, partially visible",
+        "label": "Zoe - large red parrot in foreground, looking left",
         "box_2d": [
-          379,
-          115,
-          980,
-          481
+          323,
+          0,
+          999,
+          350
         ]
       },
       {
-        "label": "Clara - small green chameleon crawling on the floor",
+        "label": "Clara - green chameleon crawling right, on the floor",
         "box_2d": [
-          452,
-          679,
-          664,
-          925
+          513,
+          674,
+          749,
+          901,
+          843,
+          896
         ]
       },
       {
-        "label": "basket - brown basket filled with colorful blocks",
+        "label": "sleeping bag - orange and blue striped one on the floor",
         "box_2d": [
-          248,
-          131,
-          396,
-          316
+          337,
+          422,
+          504,
+          500,
+          601,
+          600,
+          600,
+          600
         ]
       },
       {
-        "label": "books - stack of colorful books near the basket",
+        "label": "sleeping bag - purple and green striped one on the floor",
         "box_2d": [
-          361,
-          1,
-          472,
-          186
-        ]
-      },
-      {
-        "label": "sleeping mat - orange and blue striped mat on the floor",
-        "box_2d": [
-          327,
-          329,
-          654,
-          487
-        ]
-      },
-      {
-        "label": "sleeping mat - purple and green striped mat on the floor",
-        "box_2d": [
-          341,
-          509,
-          647,
-          703
-        ]
-      },
-      {
-        "label": "Zoe's bag - colorful bag with a brown teddy bear",
-        "box_2d": [
+          342,
+          488,
+          518,
+          506,
+          629,
           628,
-          617,
-          916,
-          818
+          629,
+          628
         ]
       },
       {
-        "label": "armchair - green upholstered armchair with a plaid pillow",
+        "label": "teddy bear - brown teddy bear peeking from under a blanket",
         "box_2d": [
-          136,
-          641,
-          510,
-          1000
+          803,
+          791,
+          906,
+          854,
+          821,
+          854,
+          821
         ]
       },
       {
-        "label": "bunny toy - small pink rabbit on the armchair",
+        "label": "basket - brown basket with colorful toy blocks",
         "box_2d": [
-          239,
-          796,
-          344,
-          851
+          198,
+          290,
+          443,
+          407,
+          515,
+          513,
+          515,
+          513
         ]
       },
       {
-        "label": "drawing - child's drawing of Zoe and Clara taped to the wall",
+        "label": "books - stacks of colorful books on the floor",
         "box_2d": [
-          81,
-          35,
-          291,
-          191
+          338,
+          1,
+          586,
+          478,
+          740,
+          660,
+          740,
+          660
+        ]
+      },
+      {
+        "label": "armchair - green armchair with a plaid cushion",
+        "box_2d": [
+          637,
+          639,
+          460,
+          937,
+          998,
+          999,
+          998
+        ]
+      },
+      {
+        "label": "pink bunny - plush toy on the green armchair",
+        "box_2d": [
+          633,
+          831,
+          440,
+          883,
+          863,
+          883,
+          863
+        ]
+      },
+      {
+        "label": "colorful blanket - striped blanket draped over the armchair",
+        "box_2d": [
+          655,
+          753,
+          497,
+          809,
+          926,
+          922,
+          926,
+          922
         ]
       }
     ]

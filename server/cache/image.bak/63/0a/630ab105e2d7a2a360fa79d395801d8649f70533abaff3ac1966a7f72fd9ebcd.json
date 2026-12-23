@@ -1,0 +1,379 @@
+{
+  "createdAt": 1780335355273,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          191,
+          0,
+          1000,
+          743
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          0,
+          335,
+          0,
+          0,
+          369,
+          307
+        ]
+      },
+      {
+        "label": "Tablet",
+        "box_2d": [
+          175,
+          461,
+          0,
+          0,
+          567,
+          529
+        ]
+      },
+      {
+        "label": "Cake on screen (top left)",
+        "box_2d": [
+          243,
+          483,
+          0,
+          0,
+          395,
+          223
+        ]
+      },
+      {
+        "label": "Cake on screen (top right)",
+        "box_2d": [
+          251,
+          744,
+          0,
+          0,
+          230,
+          215
+        ]
+      },
+      {
+        "label": "Cake on screen (bottom right)",
+        "box_2d": [
+          504,
+          745,
+          0,
+          0,
+          208,
+          215
+        ]
+      },
+      {
+        "label": "Candles on purple/green cake",
+        "box_2d": [
+          257,
+          532,
+          0,
+          0,
+          110,
+          128
+        ]
+      },
+      {
+        "label": "Candles on orange/blue cake",
+        "box_2d": [
+          259,
+          804,
+          0,
+          0,
+          80,
+          92
+        ]
+      },
+      {
+        "label": "Candles on multi-colored cake",
+        "box_2d": [
+          506,
+          804,
+          0,
+          0,
+          83,
+          92
+        ]
+      },
+      {
+        "label": "Table",
+        "box_2d": [
+          681,
+          420,
+          0,
+          0,
+          319,
+          580
+        ]
+      },
+      {
+        "label": "Wall",
+        "box_2d": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          750,
+          1000
+        ]
+      },
+      {
+        "label": "Floor",
+        "box_2d": [
+          750,
+          0,
+          1000,
+          1000
+        ]
+      },
+      {
+        "label": "Zoe's head",
+        "box_2d": [
+          191,
+          332,
+          0,
+          0,
+          251,
+          176
+        ]
+      },
+      {
+        "label": "Zoe's beak",
+        "box_2d": [
+          344,
+          342,
+          0,
+          0,
+          153,
+          140
+        ]
+      },
+      {
+        "label": "Zoe's eye",
+        "box_2d": [
+          295,
+          381,
+          0,
+          0,
+          94,
+          66
+        ]
+      },
+      {
+        "label": "Zoe's colorful feathers",
+        "box_2d": [
+          622,
+          34,
+          915,
+          455
+        ]
+      },
+      {
+        "label": "Zoe's hand",
+        "box_2d": [
+          468,
+          382,
+          0,
+          0,
+          137,
+          138
+        ]
+      },
+      {
+        "label": "Zoe's arm",
+        "box_2d": [
+          468,
+          382,
+          0,
+          0,
+          137,
+          138
+        ]
+      },
+      {
+        "label": "Zoe's plumage",
+        "box_2d": [
+          622,
+          34,
+          915,
+          455
+        ]
+      },
+      {
+        "label": "Zoe's body",
+        "box_2d": [
+          191,
+          0,
+          1000,
+          743
+        ]
+      },
+      {
+        "label": "Clara's body",
+        "box_2d": [
+          0,
+          335,
+          0,
+          0,
+          369,
+          307
+        ]
+      },
+      {
+        "label": "Clara's tail",
+        "box_2d": [
+          -2,
+          335,
+          0,
+          0,
+          369,
+          307
+        ]
+      },
+      {
+        "label": "Clara's head",
+        "box_2d": [
+          0,
+          335,
+          0,
+          0,
+          369,
+          307
+        ]
+      },
+      {
+        "label": "Zoe's foot",
+        "box_2d": [
+          468,
+          382,
+          0,
+          0,
+          137,
+          138
+        ]
+      },
+      {
+        "label": "Zoe's wing",
+        "box_2d": [
+          622,
+          34,
+          915,
+          455
+        ]
+      },
+      {
+        "label": "Zoe's foot (right)",
+        "box_2d": [
+          468,
+          382,
+          0,
+          0,
+          137,
+          138
+        ]
+      },
+      {
+        "label": "Zoe's foot (left)",
+        "box_2d": [
+          468,
+          382,
+          0,
+          0,
+          137,
+          138
+        ]
+      },
+      {
+        "label": "Candles on the cake",
+        "box_2d": [
+          257,
+          532,
+          0,
+          0,
+          110,
+          128
+        ]
+      },
+      {
+        "label": "Table surface",
+        "box_2d": [
+          681,
+          420,
+          0,
+          0,
+          319,
+          580
+        ]
+      },
+      {
+        "label": "Screen",
+        "box_2d": [
+          206,
+          394,
+          0,
+          0,
+          528,
+          529
+        ]
+      },
+      {
+        "label": "Wooden table",
+        "box_2d": [
+          681,
+          420,
+          0,
+          0,
+          319,
+          580
+        ]
+      },
+      {
+        "label": "Red bird",
+        "box_2d": [
+          191,
+          0,
+          1000,
+          743
+        ]
+      },
+      {
+        "label": "Green chameleon",
+        "box_2d": [
+          0,
+          335,
+          0,
+          0,
+          369,
+          307
+        ]
+      },
+      {
+        "label": "Stool",
+        "box_2d": [
+          681,
+          420,
+          0,
+          0,
+          319,
+          580
+        ]
+      },
+      {
+        "label": "Cake on screen",
+        "box_2d": [
+          243,
+          483,
+          0,
+          0,
+          395,
+          223
+        ]
+      }
+    ]
+  }
+}

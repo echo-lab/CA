@@ -1,52 +1,88 @@
 {
-  "createdAt": 1787350597663,
+  "createdAt": 1797018578104,
   "book": "1",
   "page": "3",
   "data": {
     "tags": [
       {
-        "label": "Zoe - large red parrot, turning to the left",
+        "label": "Zoe - large red parrot looking left",
         "box_2d": [
-          122,
-          252,
-          902,
-          814
+          63,
+          276,
+          977,
+          725
         ]
       },
       {
-        "label": "Clara - small green chameleon on the floor, looking up, hugging her tail",
+        "label": "Clara - small green chameleon hugging her tail",
         "box_2d": [
-          592,
-          791,
-          722,
-          938
+          426,
+          792,
+          984,
+          985
         ]
       },
       {
-        "label": "streamers - purple and green, hanging on the wall",
+        "label": "streamers - purple strip hanging on the wall",
         "box_2d": [
-          7,
-          40,
-          689,
-          329
+          31,
+          20,
+          715,
+          172
         ]
       },
       {
-        "label": "streamers - purple and green, scattered on the floor",
+        "label": "streamers - green strip hanging on the wall",
         "box_2d": [
-          771,
+          35,
+          168,
+          706,
+          317
+        ]
+      },
+      {
+        "label": "streamers - scattered purple pieces on the floor",
+        "box_2d": [
+          672,
           0,
-          1000,
-          1000
+          999,
+          442
         ]
       },
       {
-        "label": "Clara's tail - green and striped, being hugged by Clara",
+        "label": "streamers - scattered green pieces on the floor",
         "box_2d": [
-          710,
-          807,
-          755,
-          943
+          704,
+          382,
+          980,
+          701
+        ]
+      },
+      {
+        "label": "Clara's tail - green and striped, hugged by Clara",
+        "box_2d": [
+          738,
+          860,
+          984,
+          985
+        ]
+      },
+      {
+        "label": "tape - holding streamers to the wall",
+        "box_2d": [
+          17,
+          240,
+          91,
+          315
+        ]
+      },
+      {
+        "label": "tape - rolled piece on the floor",
+        "box_2d": [
+          687,
+          506,
+          762,
+          574
         ]
       }
     ]

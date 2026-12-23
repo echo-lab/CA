@@ -1,0 +1,216 @@
+{
+  "createdAt": 1777923219047,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          130,
+          220,
+          800,
+          299
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          630,
+          590,
+          930,
+          280,
+          279
+        ]
+      },
+      {
+        "label": "Zoe's hat",
+        "box_2d": [
+          170,
+          360,
+          330,
+          150,
+          149
+        ]
+      },
+      {
+        "label": "Zoe's scarf",
+        "box_2d": [
+          370,
+          370,
+          500,
+          110,
+          109
+        ]
+      },
+      {
+        "label": "Zoe's beads",
+        "box_2d": [
+          400,
+          380,
+          560,
+          110,
+          109
+        ]
+      },
+      {
+        "label": "Zoe's held book",
+        "box_2d": [
+          280,
+          450,
+          430,
+          70,
+          69
+        ]
+      },
+      {
+        "label": "Zoe's open book",
+        "box_2d": [
+          640,
+          290,
+          730,
+          140,
+          140
+        ]
+      },
+      {
+        "label": "Clara's held book",
+        "box_2d": [
+          770,
+          600,
+          860,
+          110,
+          110
+        ]
+      },
+      {
+        "label": "Stool",
+        "box_2d": [
+          610,
+          440,
+          700,
+          60,
+          59
+        ]
+      },
+      {
+        "label": "Stage book stack 1",
+        "box_2d": [
+          690,
+          340,
+          760,
+          70,
+          69
+        ]
+      },
+      {
+        "label": "Stage book stack 2",
+        "box_2d": [
+          690,
+          400,
+          760,
+          70,
+          69
+        ]
+      },
+      {
+        "label": "Stage book stack 3",
+        "box_2d": [
+          660,
+          490,
+          750,
+          110,
+          109
+        ]
+      },
+      {
+        "label": "Loose beads",
+        "box_2d": [
+          530,
+          640,
+          600,
+          100,
+          99
+        ]
+      },
+      {
+        "label": "Red beaded necklace",
+        "box_2d": [
+          590,
+          690,
+          680,
+          120,
+          119
+        ]
+      },
+      {
+        "label": "Empty box",
+        "box_2d": [
+          430,
+          590,
+          500,
+          110,
+          109
+        ]
+      },
+      {
+        "label": "Purple cloth",
+        "box_2d": [
+          510,
+          530,
+          590,
+          100,
+          99
+        ]
+      },
+      {
+        "label": "Green cloth",
+        "box_2d": [
+          500,
+          600,
+          560,
+          90,
+          89
+        ]
+      },
+      {
+        "label": "Ground book (single teal)",
+        "box_2d": [
+          800,
+          150,
+          860,
+          100,
+          99
+        ]
+      },
+      {
+        "label": "Ground book stack 1",
+        "box_2d": [
+          820,
+          270,
+          910,
+          100,
+          99
+        ]
+      },
+      {
+        "label": "Ground book stack 2",
+        "box_2d": [
+          820,
+          380,
+          930,
+          100,
+          99
+        ]
+      },
+      {
+        "label": "Ground book stack 3",
+        "box_2d": [
+          810,
+          800,
+          910,
+          110,
+          109
+        ]
+      }
+    ]
+  }
+}

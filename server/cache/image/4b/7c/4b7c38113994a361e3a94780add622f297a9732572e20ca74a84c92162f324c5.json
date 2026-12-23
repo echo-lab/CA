@@ -1,61 +1,61 @@
 {
-  "createdAt": 1787351504839,
+  "createdAt": 1797017982679,
   "book": "2",
   "page": "2",
   "data": {
     "tags": [
       {
-        "label": "Zoe - red parrot, sitting on a sleeping bag",
+        "label": "Zoe - red parrot with colorful feathers",
         "box_2d": [
-          129,
-          40,
-          679,
-          405
+          90,
+          15,
+          710,
+          520
         ]
       },
       {
-        "label": "Clara - green chameleon, sitting on a sleeping bag",
+        "label": "Clara - green chameleon holding a sleeping bag",
         "box_2d": [
-          455,
-          735,
-          825,
-          990
+          430,
+          680,
+          890,
+          970
         ]
       },
       {
-        "label": "sleeping bag - Zoe's yellow and blue striped",
+        "label": "sleeping bag - Zoe's yellow and blue striped one",
         "box_2d": [
-          415,
-          260,
-          926,
-          475
+          430,
+          270,
+          850,
+          610
         ]
       },
       {
-        "label": "sleeping bag - Clara's green and purple striped",
+        "label": "sleeping bag - Clara's green and purple striped one",
         "box_2d": [
-          432,
-          547,
-          889,
-          783
+          430,
+          590,
+          880,
+          950
         ]
       },
       {
-        "label": "teddy bear - brown, on Zoe's chest",
+        "label": "teddy bear - small brown toy held by Zoe",
         "box_2d": [
-          358,
-          157,
-          438,
-          249
+          345,
+          290,
+          410,
+          340
         ]
       },
       {
-        "label": "bunny toys - two pink, on Zoe's sleeping bag",
+        "label": "rabbit toy - small pink one held by Zoe",
         "box_2d": [
-          574,
-          304,
-          740,
-          420
+          560,
+          305,
+          660,
+          390
         ]
       }
     ]

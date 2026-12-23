@@ -1,0 +1,97 @@
+{
+  "createdAt": 1785450120712,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          261,
+          0,
+          1000,
+          593
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          465,
+          649,
+          705,
+          884
+        ]
+      },
+      {
+        "label": "orange and teal sleeping bag",
+        "box_2d": [
+          331,
+          360,
+          572,
+          634
+        ]
+      },
+      {
+        "label": "purple and green sleeping bag",
+        "box_2d": [
+          321,
+          589,
+          574,
+          761
+        ]
+      },
+      {
+        "label": "child's drawing",
+        "box_2d": [
+          40,
+          25,
+          289,
+          179
+        ]
+      },
+      {
+        "label": "basket of blocks",
+        "box_2d": [
+          190,
+          179,
+          400,
+          379
+        ]
+      },
+      {
+        "label": "books",
+        "box_2d": [
+          330,
+          40,
+          472,
+          261
+        ]
+      },
+      {
+        "label": "stuffed bunny",
+        "box_2d": [
+          281,
+          780,
+          372,
+          852
+        ]
+      },
+      {
+        "label": "teddy bear",
+        "box_2d": [
+          700,
+          602,
+          829,
+          687
+        ]
+      },
+      {
+        "label": "armchair",
+        "box_2d": [
+          151,
+          704,
+          521,
+          971
+        ]
+      }
+    ]
+  }
+}

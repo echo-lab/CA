@@ -1,0 +1,79 @@
+{
+  "createdAt": 1785770444478,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          112,
+          549,
+          943,
+          987
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          386,
+          202,
+          806,
+          468
+        ]
+      },
+      {
+        "label": "Zoe's feathers",
+        "box_2d": [
+          356,
+          495,
+          805,
+          677
+        ]
+      },
+      {
+        "label": "pink bunny stuffed animal",
+        "box_2d": [
+          201,
+          63,
+          407,
+          242
+        ]
+      },
+      {
+        "label": "red bunny slippers",
+        "box_2d": [
+          733,
+          441,
+          904,
+          579
+        ]
+      },
+      {
+        "label": "striped blanket",
+        "box_2d": [
+          107,
+          0,
+          919,
+          303
+        ]
+      },
+      {
+        "label": "woven blanket",
+        "box_2d": [
+          370,
+          826,
+          848,
+          987
+        ]
+      },
+      {
+        "label": "plaid mat",
+        "box_2d": [
+          674,
+          251,
+          909,
+          494
+        ]
+      }
+    ]
+  }
+}

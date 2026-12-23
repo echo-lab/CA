@@ -1,0 +1,160 @@
+{
+  "createdAt": 1780321089190,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          99,
+          444,
+          989,
+          555
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          450,
+          0,
+          930,
+          480
+        ]
+      },
+      {
+        "label": "Feathers",
+        "box_2d": [
+          510,
+          360,
+          810,
+          700
+        ]
+      },
+      {
+        "label": "Heart pattern 1",
+        "box_2d": [
+          0,
+          45,
+          130,
+          160
+        ]
+      },
+      {
+        "label": "Flower pattern 1",
+        "box_2d": [
+          140,
+          40,
+          270,
+          160
+        ]
+      },
+      {
+        "label": "Heart pattern 2",
+        "box_2d": [
+          275,
+          40,
+          400,
+          155
+        ]
+      },
+      {
+        "label": "Flower pattern 2",
+        "box_2d": [
+          405,
+          30,
+          525,
+          150
+        ]
+      },
+      {
+        "label": "Heart pattern 3",
+        "box_2d": [
+          530,
+          30,
+          650,
+          150
+        ]
+      },
+      {
+        "label": "Flower pattern 3",
+        "box_2d": [
+          660,
+          25,
+          780,
+          140
+        ]
+      },
+      {
+        "label": "Heart pattern 4",
+        "box_2d": [
+          0,
+          830,
+          130,
+          950
+        ]
+      },
+      {
+        "label": "Flower pattern 4",
+        "box_2d": [
+          140,
+          825,
+          270,
+          950
+        ]
+      },
+      {
+        "label": "Heart pattern 5",
+        "box_2d": [
+          275,
+          820,
+          400,
+          940
+        ]
+      },
+      {
+        "label": "Flower pattern 5",
+        "box_2d": [
+          405,
+          815,
+          525,
+          930
+        ]
+      },
+      {
+        "label": "Heart pattern 6",
+        "box_2d": [
+          530,
+          810,
+          650,
+          930
+        ]
+      },
+      {
+        "label": "Flower pattern 6",
+        "box_2d": [
+          660,
+          800,
+          780,
+          920
+        ]
+      },
+      {
+        "label": "Grey wall",
+        "box_2d": [
+          0,
+          160,
+          500,
+          830
+        ]
+      },
+      {
+        "label": "Floor",
+        "box_2d": [
+          500,
+          0,
+          1000,
+          1000
+        ]
+      }
+    ]
+  }
+}

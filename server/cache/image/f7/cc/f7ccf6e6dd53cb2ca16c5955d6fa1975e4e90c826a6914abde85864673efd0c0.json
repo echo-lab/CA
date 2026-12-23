@@ -1,43 +1,97 @@
 {
-  "createdAt": 1787345850325,
+  "createdAt": 1797018559301,
   "book": "1",
   "page": "1",
   "data": {
     "tags": [
       {
-        "label": "Zoe - large red parrot with striped beak and colorful wings",
+        "label": "Zoe - large red parrot with colourful feathers",
         "box_2d": [
-          38,
-          95,
-          839,
-          847
+          0,
+          279,
+          832,
+          761
         ]
       },
       {
-        "label": "Clara - green chameleon with striped tail on the floor",
+        "label": "Clara - small green chameleon on the floor",
         "box_2d": [
-          569,
-          762,
-          977,
-          988
+          706,
+          722,
+          994,
+          966
         ]
       },
       {
         "label": "Decorations - green and purple strips taped to the wall",
         "box_2d": [
-          52,
-          20,
-          756,
-          304
+          6,
+          13,
+          752,
+          418
         ]
       },
       {
-        "label": "Tape - clear tape zoe used to put on decorations on the floor",
+        "label": "Decorations - pile of green and purple strips on the floor",
         "box_2d": [
-          772,
-          285,
-          871,
-          355
+          585,
+          289,
+          1000,
+          1000
+        ]
+      },
+      {
+        "label": "Decorations - long green strip unrolling from the wall",
+        "box_2d": [
+          17,
+          841,
+          636,
+          987
+        ]
+      },
+      {
+        "label": "Decorations - long purple strip unrolling near Zoe's tail",
+        "box_2d": [
+          261,
+          803,
+          561,
+          981
+        ]
+      },
+      {
+        "label": "Scissors - silver pair on the floor",
+        "box_2d": [
+          677,
+          288,
+          748,
+          381
+        ]
+      },
+      {
+        "label": "Zoe's wing - with yellow and green taped feathers",
+        "box_2d": [
+          100,
+          107,
+          516,
+          398
+        ]
+      },
+      {
+        "label": "Door frame - light brown frame behind Zoe",
+        "box_2d": [
+          23,
+          264,
+          710,
+          801
+        ]
+      },
+      {
+        "label": "Decorations - purple coiled strip on the floor",
+        "box_2d": [
+          844,
+          350,
+          953,
+          472
         ]
       }
     ]

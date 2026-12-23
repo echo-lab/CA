@@ -1,0 +1,79 @@
+{
+  "createdAt": 1785771611275,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          50,
+          270,
+          1000,
+          950
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          480,
+          190,
+          850,
+          520
+        ]
+      },
+      {
+        "label": "Clara's party hat",
+        "box_2d": [
+          680,
+          480,
+          930,
+          700
+        ]
+      },
+      {
+        "label": "Left party hat",
+        "box_2d": [
+          660,
+          290,
+          870,
+          470
+        ]
+      },
+      {
+        "label": "Right party hat",
+        "box_2d": [
+          670,
+          780,
+          890,
+          980
+        ]
+      },
+      {
+        "label": "Party blower",
+        "box_2d": [
+          590,
+          0,
+          870,
+          190
+        ]
+      },
+      {
+        "label": "Left orange plate",
+        "box_2d": [
+          380,
+          0,
+          560,
+          290
+        ]
+      },
+      {
+        "label": "Right orange plate",
+        "box_2d": [
+          390,
+          700,
+          570,
+          980
+        ]
+      }
+    ]
+  }
+}

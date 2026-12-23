@@ -1,0 +1,70 @@
+{
+  "createdAt": 1785505256311,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          116,
+          258,
+          936,
+          479
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          348,
+          770,
+          874,
+          985
+        ]
+      },
+      {
+        "label": "purple streamer",
+        "box_2d": [
+          122,
+          440,
+          495,
+          525
+        ]
+      },
+      {
+        "label": "green streamer",
+        "box_2d": [
+          120,
+          528,
+          496,
+          610
+        ]
+      },
+      {
+        "label": "pile of streamers",
+        "box_2d": [
+          635,
+          0,
+          1000,
+          1000
+        ]
+      },
+      {
+        "label": "Zoe's wing",
+        "box_2d": [
+          206,
+          444,
+          520,
+          563
+        ]
+      },
+      {
+        "label": "Clara's face",
+        "box_2d": [
+          349,
+          785,
+          594,
+          924
+        ]
+      }
+    ]
+  }
+}

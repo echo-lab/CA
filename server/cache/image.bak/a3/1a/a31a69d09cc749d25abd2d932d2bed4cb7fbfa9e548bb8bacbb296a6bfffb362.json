@@ -1,0 +1,97 @@
+{
+  "createdAt": 1786505731933,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          142,
+          103,
+          970,
+          577
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          237,
+          381,
+          485,
+          569
+        ]
+      },
+      {
+        "label": "Train table",
+        "box_2d": [
+          142,
+          298,
+          664,
+          989
+        ]
+      },
+      {
+        "label": "Toy train",
+        "box_2d": [
+          300,
+          691,
+          467,
+          898
+        ]
+      },
+      {
+        "label": "Block tower",
+        "box_2d": [
+          160,
+          502,
+          396,
+          578
+        ]
+      },
+      {
+        "label": "Block stack",
+        "box_2d": [
+          272,
+          396,
+          359,
+          458
+        ]
+      },
+      {
+        "label": "Two cushions",
+        "box_2d": [
+          770,
+          281,
+          856,
+          450
+        ]
+      },
+      {
+        "label": "Four cushions",
+        "box_2d": [
+          762,
+          482,
+          847,
+          638
+        ]
+      },
+      {
+        "label": "Six cushions",
+        "box_2d": [
+          683,
+          743,
+          846,
+          881
+        ]
+      },
+      {
+        "label": "Bookshelves",
+        "box_2d": [
+          0,
+          369,
+          274,
+          989
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "createdAt": 1785505243817,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          35,
+          237,
+          856,
+          856
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          630,
+          725,
+          966,
+          999
+        ]
+      },
+      {
+        "label": "Scissors",
+        "box_2d": [
+          796,
+          276,
+          846,
+          323
+        ]
+      },
+      {
+        "label": "Pile of streamers",
+        "box_2d": [
+          589,
+          290,
+          999,
+          874
+        ]
+      },
+      {
+        "label": "Green streamer on wall",
+        "box_2d": [
+          133,
+          151,
+          606,
+          203
+        ]
+      },
+      {
+        "label": "Purple streamer on wall",
+        "box_2d": [
+          132,
+          70,
+          599,
+          122
+        ]
+      },
+      {
+        "label": "Green streamer",
+        "box_2d": [
+          450,
+          597,
+          729,
+          735
+        ]
+      },
+      {
+        "label": "Purple streamer",
+        "box_2d": [
+          265,
+          845,
+          609,
+          982
+        ]
+      },
+      {
+        "label": "Zoe's face",
+        "box_2d": [
+          37,
+          439,
+          208,
+          626
+        ]
+      }
+    ]
+  }
+}

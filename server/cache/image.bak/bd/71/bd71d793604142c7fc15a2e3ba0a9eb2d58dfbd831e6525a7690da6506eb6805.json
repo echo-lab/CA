@@ -1,0 +1,155 @@
+{
+  "createdAt": 1780335754735,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          104,
+          1,
+          989,
+          598
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          629,
+          715,
+          941,
+          299,
+          235
+        ]
+      },
+      {
+        "label": "Star balloon 1",
+        "box_2d": [
+          13,
+          20,
+          248,
+          155,
+          224,
+          248
+        ]
+      },
+      {
+        "label": "Star balloon 2",
+        "box_2d": [
+          178,
+          179,
+          256,
+          220,
+          249
+        ]
+      },
+      {
+        "label": "Red circular balloon 1",
+        "box_2d": [
+          37,
+          362,
+          246,
+          140,
+          161,
+          207,
+          246
+        ]
+      },
+      {
+        "label": "Star balloon 3",
+        "box_2d": [
+          38,
+          506,
+          243,
+          149,
+          158,
+          206,
+          244
+        ]
+      },
+      {
+        "label": "Star balloon 4",
+        "box_2d": [
+          46,
+          672,
+          240,
+          143,
+          158,
+          208,
+          245
+        ]
+      },
+      {
+        "label": "Red circular balloon 2",
+        "box_2d": [
+          63,
+          829,
+          247,
+          150,
+          158,
+          206,
+          245
+        ]
+      },
+      {
+        "label": "String from star balloon 1",
+        "box_2d": [
+          75,
+          70,
+          698,
+          90,
+          147
+        ]
+      },
+      {
+        "label": "String from star balloon 2",
+        "box_2d": [
+          272,
+          281,
+          878,
+          74,
+          152
+        ]
+      },
+      {
+        "label": "String from red circular balloon 1",
+        "box_2d": [
+          239,
+          404,
+          809,
+          72,
+          139
+        ]
+      },
+      {
+        "label": "String from star balloon 3",
+        "box_2d": [
+          267,
+          477,
+          882,
+          65,
+          165
+        ]
+      },
+      {
+        "label": "String from star balloon 4",
+        "box_2d": [
+          226,
+          706,
+          854,
+          80,
+          154
+        ]
+      },
+      {
+        "label": "String from red circular balloon 2",
+        "box_2d": [
+          245,
+          843,
+          858,
+          58,
+          136
+        ]
+      }
+    ]
+  }
+}

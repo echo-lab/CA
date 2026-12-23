@@ -1,124 +1,79 @@
 {
-  "createdAt": 1787444590314,
+  "createdAt": 1797018608661,
   "book": "1",
   "page": "8",
   "data": {
     "tags": [
       {
-        "label": "Zoe - red parrot, happy, squawking with open beak",
+        "label": "Zoe - large red parrot in the upper left, making sounds",
         "box_2d": [
-          0,
-          126,
-          524,
-          591
+          2,
+          203,
+          699,
+          700
         ]
       },
       {
-        "label": "Clara - purple chameleon, laughing, curled up",
+        "label": "Clara - purple chameleon in the lower right, laughing",
         "box_2d": [
-          762,
-          651,
-          958,
-          835
+          710,
+          649,
+          974,
+          980
         ]
       },
       {
-        "label": "Plate - purple, oval, under large party hat",
+        "label": "Party hat - large green and purple striped, in the bottom left",
         "box_2d": [
-          862,
-          332,
-          926,
-          506
+          620,
+          39,
+          870,
+          230
         ]
       },
       {
-        "label": "Plate - green, oval, to the left of Clara",
+        "label": "Party hat - medium green and purple striped, in the bottom center",
         "box_2d": [
-          856,
-          491,
-          916,
-          655
+          629,
+          275,
+          840,
+          420
         ]
       },
       {
-        "label": "Plate - purple, oval, behind large party hat",
+        "label": "Party hat - small green and purple striped, in the middle right",
         "box_2d": [
-          557,
-          334,
-          621,
-          508
+          520,
+          858,
+          710,
+          969
         ]
       },
       {
-        "label": "Plate - green, oval, behind small party hat",
+        "label": "Plate - large purple oval, in the bottom left",
         "box_2d": [
-          549,
-          823,
-          609,
-          987
+          860,
+          29,
+          970,
+          240
         ]
       },
       {
-        "label": "Plate - purple, oval, behind large party hat",
+        "label": "Plate - large green oval, in the bottom center",
         "box_2d": [
-          554,
-          656,
-          618,
-          830
+          860,
+          249,
+          970,
+          439
         ]
       },
       {
-        "label": "Plate - green, oval, behind small party hat",
+        "label": "Plate - small green oval, in the middle right",
         "box_2d": [
-          561,
-          172,
-          621,
-          336
-        ]
-      },
-      {
-        "label": "Plate - purple, oval, behind large party hat",
-        "box_2d": [
-          550,
-          12,
-          614,
-          186
-        ]
-      },
-      {
-        "label": "Plate - green, oval, under small party hat",
-        "box_2d": [
-          865,
-          177,
-          925,
-          341
-        ]
-      },
-      {
-        "label": "Plate - green, oval, to the right of Clara",
-        "box_2d": [
-          852,
-          836,
-          912,
-          1000
-        ]
-      },
-      {
-        "label": "Plate - purple, oval, on left side of table",
-        "box_2d": [
-          856,
-          21,
-          926,
-          185
-        ]
-      },
-      {
-        "label": "Plate - green, oval, in center of table",
-        "box_2d": [
-          557,
-          508,
-          619,
-          651
+          700,
+          840,
+          780,
+          940
         ]
       }
     ]

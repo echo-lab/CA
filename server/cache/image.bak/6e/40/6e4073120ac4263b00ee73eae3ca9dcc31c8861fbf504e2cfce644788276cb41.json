@@ -1,0 +1,88 @@
+{
+  "createdAt": 1786377850240,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          190,
+          440,
+          935,
+          955
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          290,
+          0,
+          820,
+          420
+        ]
+      },
+      {
+        "label": "Bookshelves",
+        "box_2d": [
+          0,
+          0,
+          800,
+          890
+        ]
+      },
+      {
+        "label": "Book Clara is holding",
+        "box_2d": [
+          430,
+          270,
+          560,
+          370
+        ]
+      },
+      {
+        "label": "Books Zoe is holding",
+        "box_2d": [
+          395,
+          710,
+          480,
+          800
+        ]
+      },
+      {
+        "label": "Books on the top shelf",
+        "box_2d": [
+          90,
+          250,
+          180,
+          330
+        ]
+      },
+      {
+        "label": "Books on the second shelf",
+        "box_2d": [
+          215,
+          185,
+          300,
+          345
+        ]
+      },
+      {
+        "label": "Books on the third shelf",
+        "box_2d": [
+          345,
+          175,
+          440,
+          400
+        ]
+      },
+      {
+        "label": "Books on the floor",
+        "box_2d": [
+          600,
+          125,
+          890,
+          610
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "createdAt": 1786504624847,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          130,
+          520,
+          970,
+          980
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          440,
+          40,
+          870,
+          330
+        ]
+      },
+      {
+        "label": "Clara's potted flowers",
+        "box_2d": [
+          590,
+          200,
+          750,
+          670
+        ]
+      },
+      {
+        "label": "Zoe's thought bubble",
+        "box_2d": [
+          30,
+          170,
+          430,
+          650
+        ]
+      },
+      {
+        "label": "Tall potted flower 1 (in thought bubble)",
+        "box_2d": [
+          55,
+          205,
+          370,
+          298
+        ]
+      },
+      {
+        "label": "Short potted flower 1 (in thought bubble)",
+        "box_2d": [
+          210,
+          308,
+          400,
+          405
+        ]
+      },
+      {
+        "label": "Tall potted flower 2 (in thought bubble)",
+        "box_2d": [
+          55,
+          450,
+          370,
+          545
+        ]
+      },
+      {
+        "label": "Short potted flower 2 (in thought bubble)",
+        "box_2d": [
+          210,
+          550,
+          400,
+          640
+        ]
+      },
+      {
+        "label": "Zoe's bunny slippers",
+        "box_2d": [
+          780,
+          790,
+          910,
+          930
+        ]
+      }
+    ]
+  }
+}

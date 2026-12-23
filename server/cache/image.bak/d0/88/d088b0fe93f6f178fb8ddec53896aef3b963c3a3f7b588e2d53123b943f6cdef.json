@@ -1,0 +1,160 @@
+{
+  "createdAt": 1780320974778,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe (peeking from blanket)",
+        "box_2d": [
+          72,
+          33,
+          513,
+          269
+        ]
+      },
+      {
+        "label": "Zoe's bunny slippers (peeking, left)",
+        "box_2d": [
+          435,
+          179,
+          508,
+          237
+        ]
+      },
+      {
+        "label": "Zoe's bunny slippers (peeking, right)",
+        "box_2d": [
+          448,
+          97,
+          502,
+          149
+        ]
+      },
+      {
+        "label": "Blanket",
+        "box_2d": [
+          111,
+          46,
+          509,
+          235
+        ]
+      },
+      {
+        "label": "Armchair",
+        "box_2d": [
+          100,
+          241,
+          416,
+          401
+        ]
+      },
+      {
+        "label": "Zoe (opening closet)",
+        "box_2d": [
+          88,
+          563,
+          461,
+          843
+        ]
+      },
+      {
+        "label": "Zoe's bunny slippers (at closet, left)",
+        "box_2d": [
+          407,
+          659,
+          452,
+          696
+        ]
+      },
+      {
+        "label": "Zoe's bunny slippers (at closet, right)",
+        "box_2d": [
+          418,
+          695,
+          459,
+          725
+        ]
+      },
+      {
+        "label": "Closet door",
+        "box_2d": [
+          101,
+          730,
+          427,
+          903
+        ]
+      },
+      {
+        "label": "Closet shelves",
+        "box_2d": [
+          72,
+          574,
+          319,
+          742
+        ]
+      },
+      {
+        "label": "Zoe (looking behind flowers)",
+        "box_2d": [
+          496,
+          558,
+          936,
+          856
+        ]
+      },
+      {
+        "label": "Zoe's bunny slippers (at flowers, left)",
+        "box_2d": [
+          834,
+          629,
+          874,
+          684
+        ]
+      },
+      {
+        "label": "Zoe's bunny slippers (at flowers, right)",
+        "box_2d": [
+          843,
+          690,
+          875,
+          723
+        ]
+      },
+      {
+        "label": "Potted flowers (blue 1)",
+        "box_2d": [
+          792,
+          178,
+          893,
+          258
+        ]
+      },
+      {
+        "label": "Potted flowers (orange 1)",
+        "box_2d": [
+          796,
+          281,
+          894,
+          360
+        ]
+      },
+      {
+        "label": "Potted flowers (blue 2)",
+        "box_2d": [
+          794,
+          390,
+          895,
+          470
+        ]
+      },
+      {
+        "label": "Potted flowers (orange 2)",
+        "box_2d": [
+          795,
+          492,
+          897,
+          570
+        ]
+      }
+    ]
+  }
+}

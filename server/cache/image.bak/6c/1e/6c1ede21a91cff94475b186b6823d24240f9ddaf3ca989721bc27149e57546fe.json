@@ -1,0 +1,218 @@
+{
+  "createdAt": 1780337415592,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          69,
+          27,
+          272,
+          708,
+          799
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          329,
+          484,
+          726,
+          901,
+          987
+        ]
+      },
+      {
+        "label": "Zoe's sleep mask",
+        "box_2d": [
+          121,
+          353,
+          248,
+          655,
+          394
+        ]
+      },
+      {
+        "label": "quilted blanket",
+        "box_2d": [
+          351,
+          373,
+          788,
+          719,
+          776,
+          827
+        ]
+      },
+      {
+        "label": "green cushion",
+        "box_2d": [
+          384,
+          651,
+          570,
+          980,
+          660,
+          1000
+        ]
+      },
+      {
+        "label": "chocolate chip cookie",
+        "box_2d": [
+          464,
+          449,
+          531,
+          525,
+          584,
+          547
+        ]
+      },
+      {
+        "label": "cupcake with cherry",
+        "box_2d": [
+          472,
+          506,
+          539,
+          603,
+          599,
+          602
+        ]
+      },
+      {
+        "label": "ice cream cone with cherry",
+        "box_2d": [
+          464,
+          577,
+          532,
+          657,
+          639,
+          638
+        ]
+      },
+      {
+        "label": "quilted blanket",
+        "box_2d": [
+          588,
+          602,
+          797,
+          1000,
+          996,
+          1000
+        ]
+      },
+      {
+        "label": "quilted blanket",
+        "box_2d": [
+          652,
+          38,
+          799,
+          573,
+          999,
+          997,
+          1000
+        ]
+      },
+      {
+        "label": "pink bunny toy",
+        "box_2d": [
+          817,
+          705,
+          920,
+          808,
+          913,
+          875
+        ]
+      },
+      {
+        "label": "ice cream cone with cherry",
+        "box_2d": [
+          403,
+          467,
+          477,
+          522,
+          504,
+          505
+        ]
+      },
+      {
+        "label": "stack of cushions",
+        "box_2d": [
+          278,
+          485,
+          380,
+          670,
+          617,
+          617,
+          617
+        ]
+      },
+      {
+        "label": "wall decor",
+        "box_2d": [
+          12,
+          126,
+          303,
+          819,
+          957,
+          1000,
+          1000
+        ]
+      },
+      {
+        "label": "candy wrapper",
+        "box_2d": [
+          461,
+          643,
+          534,
+          710,
+          724,
+          726
+        ]
+      },
+      {
+        "label": "quilted blanket",
+        "box_2d": [
+          632,
+          591,
+          802,
+          999,
+          1000,
+          995,
+          1000
+        ]
+      },
+      {
+        "label": "cupcake with cherry",
+        "box_2d": [
+          467,
+          698,
+          536,
+          773,
+          747,
+          750
+        ]
+      },
+      {
+        "label": "pink pillow",
+        "box_2d": [
+          378,
+          657,
+          597,
+          978,
+          674,
+          1000
+        ]
+      },
+      {
+        "label": "quilted blanket",
+        "box_2d": [
+          635,
+          468,
+          812,
+          1000,
+          997,
+          1000,
+          1000
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1603 @@
+{
+  "createdAt": 1780335330521,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          7,
+          222,
+          23,
+          -837,
+          764
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          662,
+          607,
+          984,
+          264,
+          286
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          757,
+          250,
+          961,
+          162,
+          109
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          748,
+          348,
+          970,
+          103,
+          165
+        ]
+      },
+      {
+        "label": "doorway",
+        "box_2d": [
+          27,
+          243,
+          514,
+          242,
+          398
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          693,
+          310,
+          930,
+          123,
+          283
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          538,
+          719,
+          773,
+          995,
+          302,
+          572
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          25,
+          322,
+          504,
+          50,
+          92
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          43,
+          158,
+          515,
+          48,
+          93
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          587,
+          557,
+          750,
+          996,
+          289,
+          572
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          735,
+          76,
+          327,
+          511,
+          107,
+          314,
+          562
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          18,
+          321,
+          507,
+          56,
+          92
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          643,
+          565,
+          963,
+          995,
+          296,
+          573
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          763,
+          0,
+          845,
+          431,
+          764,
+          151
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          791,
+          33,
+          830,
+          764,
+          127,
+          151
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          223,
+          962,
+          176,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          811,
+          0,
+          843,
+          428,
+          765,
+          152,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          752,
+          192,
+          829,
+          996,
+          290,
+          571
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          798,
+          285,
+          961,
+          995,
+          296,
+          572
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          549,
+          763,
+          331,
+          107,
+          313,
+          561
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          764,
+          286,
+          837,
+          996,
+          290,
+          572
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          752,
+          652,
+          803,
+          138,
+          995,
+          289,
+          571
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          233,
+          962,
+          185,
+          107,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          748,
+          349,
+          963,
+          124,
+          283
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          746,
+          451,
+          967,
+          117,
+          167
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          760,
+          192,
+          830,
+          996,
+          296,
+          572
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          740,
+          296,
+          964,
+          995,
+          297,
+          571
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          748,
+          451,
+          961,
+          116,
+          168,
+          284
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          190,
+          836,
+          996,
+          290,
+          571
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          764,
+          0,
+          845,
+          431,
+          764,
+          151,
+          128
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          209,
+          961,
+          154,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          748,
+          310,
+          967,
+          123,
+          283
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          734,
+          557,
+          750,
+          995,
+          296,
+          572
+        ]
+      },
+      {
+        "label": "scissors",
+        "box_2d": [
+          802,
+          233,
+          880,
+          109,
+          208
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          762,
+          192,
+          829,
+          996,
+          290,
+          572
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          0,
+          843,
+          428,
+          765,
+          152,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          749,
+          209,
+          961,
+          155,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          746,
+          451,
+          967,
+          117,
+          167,
+          284
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          750,
+          223,
+          961,
+          163,
+          109,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          549,
+          719,
+          772,
+          995,
+          302,
+          572
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          764,
+          286,
+          837,
+          996,
+          290,
+          572
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          763,
+          33,
+          830,
+          764,
+          127,
+          151,
+          125
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          748,
+          349,
+          963,
+          124,
+          283
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          760,
+          192,
+          830,
+          996,
+          290,
+          572
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          752,
+          190,
+          836,
+          996,
+          296,
+          572
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          762,
+          192,
+          829,
+          996,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          763,
+          33,
+          830,
+          764,
+          127,
+          151
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          209,
+          961,
+          155,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          735,
+          763,
+          327,
+          107,
+          314,
+          562
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          734,
+          565,
+          803,
+          138,
+          995,
+          296,
+          572
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          749,
+          209,
+          961,
+          154,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          757,
+          250,
+          961,
+          162,
+          109
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          762,
+          192,
+          829,
+          996,
+          290,
+          572
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          752,
+          190,
+          836,
+          996,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          223,
+          961,
+          163,
+          109,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          209,
+          961,
+          154,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          748,
+          310,
+          961,
+          123,
+          283
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          740,
+          296,
+          964,
+          995,
+          297,
+          571,
+          127
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          760,
+          192,
+          830,
+          996,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          734,
+          565,
+          803,
+          138,
+          995,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          0,
+          843,
+          428,
+          765,
+          152,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          209,
+          961,
+          154,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          763,
+          0,
+          845,
+          431,
+          764,
+          151,
+          128
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          764,
+          286,
+          837,
+          996,
+          290,
+          572,
+          128
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          798,
+          285,
+          961,
+          995,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          735,
+          763,
+          327,
+          107,
+          314,
+          562,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          233,
+          962,
+          185,
+          107,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          746,
+          451,
+          967,
+          117,
+          167,
+          284
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          750,
+          223,
+          961,
+          163,
+          109,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          791,
+          33,
+          830,
+          764,
+          127,
+          151,
+          125
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          549,
+          719,
+          772,
+          995,
+          302,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          764,
+          0,
+          845,
+          431,
+          764,
+          151,
+          128
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          734,
+          557,
+          750,
+          995,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          763,
+          33,
+          830,
+          764,
+          127,
+          151,
+          125
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          0,
+          843,
+          428,
+          765,
+          152,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          798,
+          285,
+          961,
+          995,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          762,
+          192,
+          829,
+          996,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          763,
+          33,
+          830,
+          764,
+          127,
+          151,
+          125
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          748,
+          349,
+          961,
+          124,
+          283
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          192,
+          836,
+          996,
+          290,
+          571,
+          128
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          748,
+          349,
+          963,
+          124,
+          283,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          752,
+          652,
+          803,
+          138,
+          995,
+          289,
+          571,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          209,
+          961,
+          154,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          763,
+          0,
+          845,
+          431,
+          764,
+          151,
+          128
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          752,
+          190,
+          836,
+          996,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          748,
+          310,
+          961,
+          123,
+          283,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          791,
+          33,
+          830,
+          764,
+          127,
+          151,
+          125
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          752,
+          190,
+          836,
+          996,
+          290,
+          571,
+          128
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          0,
+          843,
+          428,
+          765,
+          152,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          791,
+          33,
+          830,
+          764,
+          127,
+          151,
+          125
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          750,
+          223,
+          961,
+          163,
+          109,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          752,
+          652,
+          803,
+          138,
+          995,
+          289,
+          571,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          0,
+          843,
+          428,
+          765,
+          152,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          798,
+          285,
+          961,
+          995,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          791,
+          33,
+          830,
+          764,
+          127,
+          151,
+          125
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          749,
+          209,
+          961,
+          154,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          763,
+          0,
+          845,
+          431,
+          764,
+          151,
+          128
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          752,
+          190,
+          836,
+          996,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          764,
+          286,
+          837,
+          996,
+          290,
+          572,
+          128
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          746,
+          451,
+          967,
+          117,
+          167,
+          284,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          750,
+          223,
+          961,
+          163,
+          109,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          233,
+          962,
+          185,
+          107,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          752,
+          190,
+          836,
+          996,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          798,
+          285,
+          961,
+          995,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          764,
+          286,
+          837,
+          996,
+          290,
+          572,
+          128
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          757,
+          250,
+          961,
+          162,
+          109
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          750,
+          223,
+          961,
+          163,
+          109,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          763,
+          33,
+          830,
+          764,
+          127,
+          151,
+          125
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          791,
+          33,
+          830,
+          764,
+          127,
+          151,
+          125
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          760,
+          192,
+          830,
+          996,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          762,
+          192,
+          829,
+          996,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          791,
+          33,
+          830,
+          764,
+          127,
+          151,
+          125
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          190,
+          836,
+          996,
+          290,
+          571,
+          128
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          233,
+          962,
+          185,
+          107,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          762,
+          192,
+          829,
+          996,
+          290,
+          572,
+          128
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          735,
+          763,
+          327,
+          107,
+          314,
+          562,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          762,
+          192,
+          829,
+          996,
+          290,
+          572,
+          128
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          752,
+          652,
+          803,
+          138,
+          995,
+          289,
+          571,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          752,
+          190,
+          836,
+          996,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          748,
+          349,
+          963,
+          124,
+          283,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          209,
+          961,
+          154,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          760,
+          192,
+          830,
+          996,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          763,
+          0,
+          845,
+          431,
+          764,
+          151,
+          128
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          749,
+          209,
+          961,
+          154,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          223,
+          961,
+          163,
+          109,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          0,
+          843,
+          428,
+          765,
+          152,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          734,
+          565,
+          803,
+          138,
+          995,
+          296,
+          572,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          223,
+          961,
+          163,
+          109,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          740,
+          296,
+          964,
+          995,
+          297,
+          571,
+          127
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          748,
+          310,
+          961,
+          123,
+          283,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          748,
+          349,
+          961,
+          124,
+          283,
+          126
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          740,
+          296,
+          964,
+          995,
+          297,
+          571,
+          127
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          764,
+          286,
+          837,
+          996,
+          290,
+          572,
+          128
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          749,
+          209,
+          961,
+          154,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          746,
+          451,
+          967,
+          117,
+          167,
+          284,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          750,
+          190,
+          836,
+          996,
+          290,
+          571,
+          128
+        ]
+      },
+      {
+        "label": "purple decoration strip",
+        "box_2d": [
+          735,
+          763,
+          327,
+          107,
+          314,
+          562,
+          126
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          764,
+          0,
+          845,
+          431,
+          764,
+          151,
+          128
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          749,
+          209,
+          961,
+          154,
+          110,
+          124
+        ]
+      },
+      {
+        "label": "green decoration strip",
+        "box_2d": [
+          752,
+          652,
+          803,
+          138,
+          995,
+          289,
+          571,
+          126
+        ]
+      }
+    ]
+  }
+}

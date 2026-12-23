@@ -1,0 +1,142 @@
+{
+  "createdAt": 1780321346804,
+  "data": {
+    "tags": [
+      {
+        "label": "Clara",
+        "box_2d": [
+          362,
+          143,
+          680,
+          230,
+          229
+        ]
+      },
+      {
+        "label": "Zoe",
+        "box_2d": [
+          174,
+          484,
+          973,
+          506,
+          470,
+          248
+        ]
+      },
+      {
+        "label": "thought bubble",
+        "box_2d": [
+          1,
+          64,
+          411,
+          407,
+          571,
+          570,
+          305
+        ]
+      },
+      {
+        "label": "orange flowers in red pot 1 (thought)",
+        "box_2d": [
+          128,
+          126,
+          380,
+          105,
+          274,
+          272
+        ]
+      },
+      {
+        "label": "orange flowers in red pot 2 (thought)",
+        "box_2d": [
+          198,
+          242,
+          390,
+          83,
+          322,
+          298
+        ]
+      },
+      {
+        "label": "orange flowers in red pot 3 (thought)",
+        "box_2d": [
+          32,
+          328,
+          404,
+          110,
+          387,
+          419,
+          275
+        ]
+      },
+      {
+        "label": "orange flowers in red pot 4 (thought)",
+        "box_2d": [
+          159,
+          484,
+          394,
+          115,
+          285,
+          282,
+          279
+        ]
+      },
+      {
+        "label": "blue flowers in green pot 1 (ground)",
+        "box_2d": [
+          664,
+          10,
+          845,
+          139,
+          126,
+          134
+        ]
+      },
+      {
+        "label": "orange flowers in purple pot 1 (ground)",
+        "box_2d": [
+          672,
+          144,
+          845,
+          124,
+          136,
+          135
+        ]
+      },
+      {
+        "label": "blue flowers in green pot 2 (ground)",
+        "box_2d": [
+          663,
+          280,
+          845,
+          130,
+          135,
+          136
+        ]
+      },
+      {
+        "label": "orange flowers in purple pot 2 (ground)",
+        "box_2d": [
+          672,
+          410,
+          847,
+          126,
+          138,
+          135
+        ]
+      },
+      {
+        "label": "Zoe's left bunny slipper",
+        "box_2d": [
+          922,
+          572,
+          999,
+          69,
+          114,
+          142,
+          54
+        ]
+      }
+    ]
+  }
+}

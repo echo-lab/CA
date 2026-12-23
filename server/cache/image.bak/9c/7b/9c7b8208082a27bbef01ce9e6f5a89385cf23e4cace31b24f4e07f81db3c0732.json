@@ -1,0 +1,79 @@
+{
+  "createdAt": 1785450109154,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          140,
+          5,
+          875,
+          520
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          335,
+          700,
+          930,
+          990
+        ]
+      },
+      {
+        "label": "Zoe's blanket",
+        "box_2d": [
+          380,
+          320,
+          510,
+          470
+        ]
+      },
+      {
+        "label": "Teddy bear",
+        "box_2d": [
+          430,
+          240,
+          500,
+          290
+        ]
+      },
+      {
+        "label": "Zoe's bunny slippers",
+        "box_2d": [
+          785,
+          230,
+          860,
+          390
+        ]
+      },
+      {
+        "label": "Green door",
+        "box_2d": [
+          30,
+          350,
+          700,
+          680
+        ]
+      },
+      {
+        "label": "Chameleon family picture",
+        "box_2d": [
+          150,
+          750,
+          510,
+          960
+        ]
+      },
+      {
+        "label": "Zoe's colorful feathers",
+        "box_2d": [
+          430,
+          60,
+          720,
+          310
+        ]
+      }
+    ]
+  }
+}

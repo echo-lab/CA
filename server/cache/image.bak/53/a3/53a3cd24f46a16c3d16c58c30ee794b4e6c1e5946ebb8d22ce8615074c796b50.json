@@ -1,0 +1,187 @@
+{
+  "createdAt": 1781199266486,
+  "data": {
+    "tags": [
+      {
+        "label": "Clara",
+        "box_2d": [
+          359,
+          360,
+          672,
+          498
+        ]
+      },
+      {
+        "label": "Zoe",
+        "box_2d": [
+          168,
+          590,
+          755,
+          988
+        ]
+      },
+      {
+        "label": "Toy train table",
+        "box_2d": [
+          450,
+          303,
+          843,
+          946
+        ]
+      },
+      {
+        "label": "Toy train",
+        "box_2d": [
+          498,
+          622,
+          638,
+          739
+        ]
+      },
+      {
+        "label": "Clara's first block stack (2 blocks)",
+        "box_2d": [
+          503,
+          316,
+          597,
+          364
+        ]
+      },
+      {
+        "label": "Clara's second block stack (4 blocks)",
+        "box_2d": [
+          468,
+          412,
+          593,
+          459
+        ]
+      },
+      {
+        "label": "Clara's third block stack (tallest)",
+        "box_2d": [
+          414,
+          421,
+          593,
+          467
+        ]
+      },
+      {
+        "label": "Bookshelves in background",
+        "box_2d": [
+          0,
+          297,
+          447,
+          1000
+        ]
+      },
+      {
+        "label": "Books stack 1 (blue)",
+        "box_2d": [
+          334,
+          219,
+          401,
+          288
+        ]
+      },
+      {
+        "label": "Books stack 2 (red, green, orange)",
+        "box_2d": [
+          365,
+          0,
+          413,
+          142
+        ]
+      },
+      {
+        "label": "Books stack 3 (blue, orange)",
+        "box_2d": [
+          292,
+          0,
+          345,
+          126
+        ]
+      },
+      {
+        "label": "Books stack 4 (blue/orange)",
+        "box_2d": [
+          420,
+          814,
+          483,
+          999
+        ]
+      },
+      {
+        "label": "Books stack 5 (purple/green)",
+        "box_2d": [
+          454,
+          911,
+          501,
+          992
+        ]
+      },
+      {
+        "label": "Books stack 6 (orange/yellow)",
+        "box_2d": [
+          447,
+          856,
+          492,
+          903
+        ]
+      },
+      {
+        "label": "Books stack 7 (under table, left)",
+        "box_2d": [
+          780,
+          360,
+          915,
+          497
+        ]
+      },
+      {
+        "label": "Books stack 8 (under table, right)",
+        "box_2d": [
+          725,
+          622,
+          816,
+          863
+        ]
+      },
+      {
+        "label": "Blue square block",
+        "box_2d": [
+          784,
+          199,
+          908,
+          321
+        ]
+      },
+      {
+        "label": "Trees (play area background)",
+        "box_2d": [
+          28,
+          0,
+          381,
+          273
+        ]
+      },
+      {
+        "label": "String lights",
+        "box_2d": [
+          167,
+          0,
+          246,
+          218
+        ]
+      },
+      {
+        "label": "Play area stage",
+        "box_2d": [
+          225,
+          0,
+          369,
+          237
+        ]
+      }
+    ]
+  }
+}

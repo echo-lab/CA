@@ -1,0 +1,145 @@
+{
+  "createdAt": 1780335738995,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          150,
+          0,
+          900,
+          700
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          550,
+          700,
+          880,
+          270
+        ]
+      },
+      {
+        "label": "star balloon 1",
+        "box_2d": [
+          0,
+          0,
+          200,
+          190,
+          190
+        ]
+      },
+      {
+        "label": "red balloon 1",
+        "box_2d": [
+          0,
+          180,
+          200,
+          160,
+          160
+        ]
+      },
+      {
+        "label": "star balloon 2",
+        "box_2d": [
+          0,
+          330,
+          200,
+          180,
+          180
+        ]
+      },
+      {
+        "label": "star balloon 3",
+        "box_2d": [
+          0,
+          490,
+          200,
+          180,
+          180
+        ]
+      },
+      {
+        "label": "star balloon 4",
+        "box_2d": [
+          0,
+          650,
+          200,
+          180,
+          180
+        ]
+      },
+      {
+        "label": "red balloon 2",
+        "box_2d": [
+          0,
+          810,
+          200,
+          160,
+          160
+        ]
+      },
+      {
+        "label": "string for star balloon 1",
+        "box_2d": [
+          180,
+          90,
+          520,
+          105,
+          15
+        ]
+      },
+      {
+        "label": "string for red balloon 1",
+        "box_2d": [
+          180,
+          260,
+          520,
+          15,
+          15
+        ]
+      },
+      {
+        "label": "string for star balloon 2",
+        "box_2d": [
+          180,
+          415,
+          520,
+          15,
+          15
+        ]
+      },
+      {
+        "label": "string for star balloon 3",
+        "box_2d": [
+          180,
+          575,
+          520,
+          15,
+          15
+        ]
+      },
+      {
+        "label": "string for star balloon 4",
+        "box_2d": [
+          180,
+          740,
+          520,
+          15,
+          15
+        ]
+      },
+      {
+        "label": "string for red balloon 2",
+        "box_2d": [
+          180,
+          895,
+          800,
+          15,
+          15
+        ]
+      }
+    ]
+  }
+}

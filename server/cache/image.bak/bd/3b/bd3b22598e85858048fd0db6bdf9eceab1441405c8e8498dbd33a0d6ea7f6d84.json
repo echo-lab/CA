@@ -1,0 +1,115 @@
+{
+  "createdAt": 1780671850319,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          394,
+          381,
+          977,
+          977
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          463,
+          190,
+          930,
+          444
+        ]
+      },
+      {
+        "label": "Clara's stack of 1 book",
+        "box_2d": [
+          831,
+          30,
+          915,
+          230
+        ]
+      },
+      {
+        "label": "Clara's stack of 2 books",
+        "box_2d": [
+          781,
+          230,
+          918,
+          385
+        ]
+      },
+      {
+        "label": "Clara's stack of 3 books",
+        "box_2d": [
+          775,
+          396,
+          888,
+          545
+        ]
+      },
+      {
+        "label": "bookshelf 1",
+        "box_2d": [
+          105,
+          30,
+          608,
+          203
+        ]
+      },
+      {
+        "label": "bookshelf 2",
+        "box_2d": [
+          106,
+          201,
+          609,
+          393
+        ]
+      },
+      {
+        "label": "bookshelf 3",
+        "box_2d": [
+          107,
+          392,
+          609,
+          584
+        ]
+      },
+      {
+        "label": "bookshelf 4",
+        "box_2d": [
+          108,
+          583,
+          610,
+          726
+        ]
+      },
+      {
+        "label": "background bookshelf 1",
+        "box_2d": [
+          120,
+          727,
+          510,
+          835
+        ]
+      },
+      {
+        "label": "background bookshelf 2",
+        "box_2d": [
+          130,
+          833,
+          477,
+          924
+        ]
+      },
+      {
+        "label": "background bookshelf 3",
+        "box_2d": [
+          138,
+          919,
+          452,
+          966
+        ]
+      }
+    ]
+  }
+}

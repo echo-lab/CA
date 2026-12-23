@@ -1,0 +1,52 @@
+{
+  "createdAt": 1785507580237,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          116,
+          62,
+          935,
+          875
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          595,
+          693,
+          841,
+          921
+        ]
+      },
+      {
+        "label": "chalkboard",
+        "box_2d": [
+          50,
+          345,
+          450,
+          702
+        ]
+      },
+      {
+        "label": "wall streamers",
+        "box_2d": [
+          29,
+          99,
+          482,
+          915
+        ]
+      },
+      {
+        "label": "floor streamers",
+        "box_2d": [
+          480,
+          0,
+          999,
+          1000
+        ]
+      }
+    ]
+  }
+}

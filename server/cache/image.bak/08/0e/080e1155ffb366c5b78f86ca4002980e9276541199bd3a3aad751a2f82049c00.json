@@ -1,0 +1,61 @@
+{
+  "createdAt": 1785505233365,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          170,
+          0,
+          999,
+          600
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          10,
+          300,
+          350,
+          550
+        ]
+      },
+      {
+        "label": "tablet",
+        "box_2d": [
+          200,
+          450,
+          850,
+          980
+        ]
+      },
+      {
+        "label": "purple and green striped cake",
+        "box_2d": [
+          250,
+          470,
+          710,
+          720
+        ]
+      },
+      {
+        "label": "orange and blue striped cake",
+        "box_2d": [
+          260,
+          730,
+          520,
+          960
+        ]
+      },
+      {
+        "label": "purple, yellow, and green striped cake",
+        "box_2d": [
+          570,
+          730,
+          830,
+          960
+        ]
+      }
+    ]
+  }
+}

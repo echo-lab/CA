@@ -1,0 +1,98 @@
+{
+  "createdAt": 1786505931294,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          180,
+          230,
+          830,
+          466,
+          547
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          640,
+          580,
+          920,
+          230,
+          229
+        ]
+      },
+      {
+        "label": "books under Zoe",
+        "box_2d": [
+          670,
+          310,
+          810,
+          210,
+          210
+        ]
+      },
+      {
+        "label": "stack of books",
+        "box_2d": [
+          620,
+          810,
+          860,
+          120,
+          318
+        ]
+      },
+      {
+        "label": "open book",
+        "box_2d": [
+          800,
+          480,
+          940,
+          140,
+          140
+        ]
+      },
+      {
+        "label": "Zoe's headpiece",
+        "box_2d": [
+          440,
+          280,
+          600,
+          110,
+          150
+        ]
+      },
+      {
+        "label": "Zoe's necklace",
+        "box_2d": [
+          480,
+          280,
+          590,
+          120,
+          120
+        ]
+      },
+      {
+        "label": "Clara's laughing face",
+        "box_2d": [
+          680,
+          660,
+          810,
+          90,
+          90
+        ]
+      },
+      {
+        "label": "Zoe's smiling face",
+        "box_2d": [
+          450,
+          310,
+          540,
+          80,
+          60,
+          60
+        ]
+      }
+    ]
+  }
+}

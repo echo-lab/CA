@@ -1,0 +1,97 @@
+{
+  "createdAt": 1786377591054,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          198,
+          585,
+          976,
+          909
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          603,
+          126,
+          905,
+          370
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          70,
+          43,
+          593,
+          957
+        ]
+      },
+      {
+        "label": "single yellow book",
+        "box_2d": [
+          708,
+          47,
+          852,
+          236
+        ]
+      },
+      {
+        "label": "stack of two books",
+        "box_2d": [
+          712,
+          188,
+          837,
+          353
+        ]
+      },
+      {
+        "label": "stack of three books",
+        "box_2d": [
+          755,
+          522,
+          905,
+          701
+        ]
+      },
+      {
+        "label": "stack of books",
+        "box_2d": [
+          684,
+          344,
+          805,
+          495
+        ]
+      },
+      {
+        "label": "stack of books",
+        "box_2d": [
+          790,
+          303,
+          933,
+          484
+        ]
+      },
+      {
+        "label": "stack of books",
+        "box_2d": [
+          789,
+          80,
+          966,
+          259
+        ]
+      },
+      {
+        "label": "stack of books",
+        "box_2d": [
+          773,
+          202,
+          878,
+          362
+        ]
+      }
+    ]
+  }
+}

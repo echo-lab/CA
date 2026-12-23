@@ -1,0 +1,223 @@
+{
+  "createdAt": 1781199328625,
+  "data": {
+    "tags": [
+      {
+        "label": "Clara",
+        "box_2d": [
+          107,
+          178,
+          740,
+          320,
+          538
+        ]
+      },
+      {
+        "label": "blue blocks stack",
+        "box_2d": [
+          278,
+          190,
+          432,
+          60,
+          119
+        ]
+      },
+      {
+        "label": "tall blocks stack",
+        "box_2d": [
+          267,
+          237,
+          422,
+          96,
+          160
+        ]
+      },
+      {
+        "label": "play table",
+        "box_2d": [
+          174,
+          62,
+          560,
+          378,
+          631,
+          885
+        ]
+      },
+      {
+        "label": "bookshelf 1",
+        "box_2d": [
+          -20,
+          157,
+          117,
+          173,
+          115,
+          1000
+        ]
+      },
+      {
+        "label": "bookshelf 2",
+        "box_2d": [
+          4,
+          334,
+          147,
+          204,
+          117,
+          1000
+        ]
+      },
+      {
+        "label": "bookshelf 3",
+        "box_2d": [
+          18,
+          746,
+          144,
+          204,
+          115,
+          1000
+        ]
+      },
+      {
+        "label": "train set",
+        "box_2d": [
+          261,
+          509,
+          298,
+          143,
+          212,
+          689
+        ]
+      },
+      {
+        "label": "book",
+        "box_2d": [
+          587,
+          605,
+          746,
+          120,
+          225,
+          972
+        ]
+      },
+      {
+        "label": "stack of books (Zoe's main)",
+        "box_2d": [
+          556,
+          539,
+          728,
+          147,
+          301,
+          972
+        ]
+      },
+      {
+        "label": "stack of books (Zoe's secondary)",
+        "box_2d": [
+          599,
+          350,
+          770,
+          205,
+          372,
+          972
+        ]
+      },
+      {
+        "label": "stack of books (floor left)",
+        "box_2d": [
+          663,
+          0,
+          841,
+          749,
+          270,
+          972
+        ]
+      },
+      {
+        "label": "stack of books (floor middle-left)",
+        "box_2d": [
+          621,
+          273,
+          714,
+          198,
+          321,
+          972
+        ]
+      },
+      {
+        "label": "stack of books (floor middle-right)",
+        "box_2d": [
+          151,
+          752,
+          192,
+          72,
+          126,
+          972
+        ]
+      },
+      {
+        "label": "stack of books (floor far-right)",
+        "box_2d": [
+          146,
+          801,
+          232,
+          109,
+          195,
+          972
+        ]
+      },
+      {
+        "label": "Zoe",
+        "box_2d": [
+          128,
+          591,
+          732,
+          459,
+          963,
+          1000
+        ]
+      },
+      {
+        "label": "stack of books (table left)",
+        "box_2d": [
+          48,
+          82,
+          143,
+          142,
+          1000
+        ]
+      },
+      {
+        "label": "large teal block",
+        "box_2d": [
+          504,
+          56,
+          666,
+          207,
+          249,
+          972
+        ]
+      },
+      {
+        "label": "stack of books (floor background)",
+        "box_2d": [
+          188,
+          837,
+          238,
+          72,
+          123,
+          972
+        ]
+      },
+      {
+        "label": "stack of books (floor background)",
+        "box_2d": [
+          198,
+          891,
+          238,
+          74,
+          124,
+          972
+        ]
+      }
+    ]
+  }
+}

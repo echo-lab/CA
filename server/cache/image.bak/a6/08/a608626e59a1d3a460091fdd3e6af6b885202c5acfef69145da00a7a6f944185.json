@@ -1,0 +1,106 @@
+{
+  "createdAt": 1780337362190,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          54,
+          283,
+          762,
+          755
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          399,
+          703,
+          679,
+          936
+        ]
+      },
+      {
+        "label": "Zoe's sleep mask",
+        "box_2d": [
+          49,
+          394,
+          206,
+          574
+        ]
+      },
+      {
+        "label": "Zoe's teddy bear",
+        "box_2d": [
+          608,
+          383,
+          706,
+          477
+        ]
+      },
+      {
+        "label": "Zoe's striped blanket",
+        "box_2d": [
+          599,
+          137,
+          1000,
+          843
+        ]
+      },
+      {
+        "label": "Clara's bed base",
+        "box_2d": [
+          657,
+          650,
+          1000,
+          999
+        ]
+      },
+      {
+        "label": "Clara's pink pillow",
+        "box_2d": [
+          389,
+          656,
+          523,
+          804
+        ]
+      },
+      {
+        "label": "Clara's scalloped blanket",
+        "box_2d": [
+          540,
+          608,
+          868,
+          856
+        ]
+      },
+      {
+        "label": "Clara's stuffed bunny",
+        "box_2d": [
+          433,
+          704,
+          535,
+          796
+        ]
+      },
+      {
+        "label": "Wallpaper",
+        "box_2d": [
+          3,
+          0,
+          751,
+          998
+        ]
+      },
+      {
+        "label": "Floor",
+        "box_2d": [
+          727,
+          0,
+          1000,
+          1000
+        ]
+      }
+    ]
+  }
+}

@@ -1,97 +1,97 @@
 {
-  "createdAt": 1787350917365,
+  "createdAt": 1797018596883,
   "book": "1",
   "page": "7",
   "data": {
     "tags": [
       {
-        "label": "Zoe - large red parrot with colorful feathers, looking sad",
+        "label": "Zoe - large red parrot, looking upset",
         "box_2d": [
           0,
-          80,
-          524,
-          707
+          160,
+          670,
+          780
         ]
       },
       {
-        "label": "Clara - small green chameleon on the table, raising a hand",
+        "label": "Clara - small green chameleon on the right, raising a hand",
         "box_2d": [
-          349,
-          793,
-          581,
+          360,
+          800,
+          620,
+          990
+        ]
+      },
+      {
+        "label": "Table - light gray-green surface set for a party",
+        "box_2d": [
+          510,
+          0,
+          1000,
           1000
         ]
       },
       {
-        "label": "Table - light grey surface with party decorations",
+        "label": "Party hat - large purple and green striped hat in the front left",
         "box_2d": [
-          181,
-          0,
-          238,
-          24
+          660,
+          110,
+          930,
+          390
         ]
       },
       {
-        "label": "Party hat - large green and purple striped hat, front-left on the table",
+        "label": "Party hat - medium purple and green striped hat behind Zoe",
         "box_2d": [
-          476,
-          37,
-          676,
-          162
+          490,
+          150,
+          700,
+          360
         ]
       },
       {
-        "label": "Party hat - small green and purple striped hat, in the back row",
+        "label": "Party hat - small purple and green striped hat near Clara",
         "box_2d": [
-          727,
-          208,
-          867,
-          298
+          560,
+          840,
+          710,
+          960
         ]
       },
       {
-        "label": "Purple plate - oval plate on the left side of the table",
+        "label": "Plate - large purple oval plate in the front left",
         "box_2d": [
-          868,
-          29,
-          940,
-          174
+          860,
+          200,
+          970,
+          380
         ]
       },
       {
-        "label": "Green plate - oval plate on the right side of the table",
+        "label": "Plate - green oval plate in the middle left",
         "box_2d": [
-          874,
-          176,
-          943,
-          328
+          620,
+          200,
+          700,
+          350
         ]
       },
       {
-        "label": "Cardboard box - open box with a party hat graphic in the background",
+        "label": "Plate - purple oval plate in the middle right",
         "box_2d": [
-          227,
-          798,
-          325,
-          956
+          620,
+          660,
+          700,
+          800
         ]
       },
       {
-        "label": "Cardboard box - smaller box with folded cloth in the background",
+        "label": "Plate - green oval plate in the back right",
         "box_2d": [
-          301,
-          764,
-          414,
-          881
-        ]
-      },
-      {
-        "label": "Wall - light teal wall with vertical stripes and swirly patterns",
-        "box_2d": [
-          0,
-          0,
-          198,
-          25
+          690,
+          840,
+          760,
+          960
         ]
       }
     ]

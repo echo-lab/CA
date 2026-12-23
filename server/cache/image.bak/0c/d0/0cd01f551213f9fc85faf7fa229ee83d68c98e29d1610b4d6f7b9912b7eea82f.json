@@ -1,0 +1,97 @@
+{
+  "createdAt": 1786505933543,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          100,
+          142,
+          706,
+          526
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          638,
+          515,
+          937,
+          831
+        ]
+      },
+      {
+        "label": "Zoe's hat",
+        "box_2d": [
+          159,
+          321,
+          290,
+          482
+        ]
+      },
+      {
+        "label": "Zoe's necklace",
+        "box_2d": [
+          308,
+          350,
+          469,
+          449
+        ]
+      },
+      {
+        "label": "book Zoe is holding",
+        "box_2d": [
+          303,
+          448,
+          439,
+          520
+        ]
+      },
+      {
+        "label": "Clara's book",
+        "box_2d": [
+          710,
+          502,
+          804,
+          606
+        ]
+      },
+      {
+        "label": "books",
+        "box_2d": [
+          799,
+          810,
+          915,
+          921
+        ]
+      },
+      {
+        "label": "stage",
+        "box_2d": [
+          168,
+          0,
+          893,
+          1000
+        ]
+      },
+      {
+        "label": "Zoe's colorful feathers",
+        "box_2d": [
+          233,
+          142,
+          477,
+          313
+        ]
+      },
+      {
+        "label": "open book",
+        "box_2d": [
+          510,
+          166,
+          573,
+          323
+        ]
+      }
+    ]
+  }
+}

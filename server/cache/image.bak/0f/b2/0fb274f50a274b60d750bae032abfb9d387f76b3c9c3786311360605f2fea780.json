@@ -1,0 +1,159 @@
+{
+  "createdAt": 1780320831573,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          180,
+          9,
+          951,
+          465,
+          586
+        ]
+      },
+      {
+        "label": "Zoe's right rabbit slipper",
+        "box_2d": [
+          757,
+          213,
+          923,
+          101,
+          159
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          567,
+          738,
+          984,
+          233,
+          489,
+          451
+        ]
+      },
+      {
+        "label": "Zoe's left rabbit slipper",
+        "box_2d": [
+          795,
+          200,
+          909,
+          101,
+          161
+        ]
+      },
+      {
+        "label": "teddy bear",
+        "box_2d": [
+          471,
+          202,
+          572,
+          99,
+          75,
+          70
+        ]
+      },
+      {
+        "label": "green door",
+        "box_2d": [
+          34,
+          310,
+          816,
+          523,
+          260,
+          865,
+          221,
+          4,
+          1,
+          16
+        ]
+      },
+      {
+        "label": "purple door frame",
+        "box_2d": [
+          32,
+          448,
+          229,
+          523,
+          102,
+          748,
+          221,
+          475,
+          4,
+          16
+        ]
+      },
+      {
+        "label": "chameleon character 1 in picture",
+        "box_2d": [
+          278,
+          614,
+          409,
+          119,
+          252,
+          308,
+          187,
+          4,
+          16
+        ]
+      },
+      {
+        "label": "chameleon character 2 in picture",
+        "box_2d": [
+          303,
+          803,
+          425,
+          129,
+          144,
+          321,
+          114,
+          4,
+          16
+        ]
+      },
+      {
+        "label": "rolled up blanket/towel",
+        "box_2d": [
+          376,
+          357,
+          632,
+          159,
+          197,
+          110,
+          4,
+          16
+        ]
+      },
+      {
+        "label": "heart-patterned fabric",
+        "box_2d": [
+          390,
+          266,
+          513,
+          99,
+          148,
+          82,
+          79,
+          4,
+          16
+        ]
+      },
+      {
+        "label": "picture frame",
+        "box_2d": [
+          303,
+          707,
+          432,
+          185,
+          55,
+          302,
+          482,
+          187,
+          4,
+          16
+        ]
+      }
+    ]
+  }
+}

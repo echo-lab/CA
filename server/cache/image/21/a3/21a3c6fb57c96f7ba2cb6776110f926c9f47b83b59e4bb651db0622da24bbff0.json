@@ -1,70 +1,79 @@
 {
-  "createdAt": 1787443591460,
+  "createdAt": 1797018561801,
   "book": "1",
   "page": "2",
   "data": {
     "tags": [
       {
-        "label": "Zoe - large red parrot looking at a tablet",
+        "label": "Zoe - large red parrot looking at the tablet",
         "box_2d": [
-          203,
+          219,
           0,
-          985,
-          542
+          999,
+          755
         ]
       },
       {
         "label": "Clara - green chameleon on Zoe's head",
         "box_2d": [
-          87,
-          138,
-          296,
-          436
+          29,
+          307,
+          396,
+          617
         ]
       },
       {
-        "label": "tablet - black screen displaying cakes",
+        "label": "tablet - black electronic device displaying cakes",
         "box_2d": [
-          217,
-          465,
-          717,
-          923
+          151,
+          480,
+          874,
+          989
         ]
       },
       {
-        "label": "cake - tall purple and green striped cake on the tablet screen",
+        "label": "cake - large purple and green striped cake on the tablet screen",
         "box_2d": [
-          252,
-          457,
-          635,
-          645
-        ]
-      },
-      {
-        "label": "cake - orange and blue striped cake with candles on the tablet screen",
-        "box_2d": [
-          293,
-          721,
-          490,
-          851
-        ]
-      },
-      {
-        "label": "cake - purple, green, and yellow striped cake with candles on the tablet screen",
-        "box_2d": [
-          502,
+          228,
+          513,
           672,
-          687,
-          796
+          759
         ]
       },
       {
-        "label": "Zoe's feathers - blue, green, and yellow feathers on her wing",
+        "label": "cake - orange and blue striped cake on the tablet screen",
         "box_2d": [
-          621,
-          59,
-          946,
-          548
+          205,
+          770,
+          497,
+          959
+        ]
+      },
+      {
+        "label": "cake - yellow, purple, and green striped cake on the tablet screen",
+        "box_2d": [
+          512,
+          774,
+          804,
+          960
+        ]
+      },
+      {
+        "label": "Zoe's beak - black and white striped beak",
+        "box_2d": [
+          379,
+          302,
+          538,
+          477
+        ]
+      },
+      {
+        "label": "table - brown wooden table holding the tablet",
+        "box_2d": [
+          593,
+          477,
+          1000,
+          1000
         ]
       }
     ]

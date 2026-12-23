@@ -1,0 +1,540 @@
+{
+  "createdAt": 1780335241211,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          415,
+          363,
+          912,
+          968
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          492,
+          187,
+          901,
+          475
+        ]
+      },
+      {
+        "label": "book stack 1",
+        "box_2d": [
+          798,
+          126,
+          897,
+          208
+        ]
+      },
+      {
+        "label": "book stack 2",
+        "box_2d": [
+          805,
+          212,
+          897,
+          294
+        ]
+      },
+      {
+        "label": "book stack 3",
+        "box_2d": [
+          803,
+          367,
+          896,
+          252
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          62,
+          55,
+          594,
+          409
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          108,
+          482,
+          593,
+          729
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          181,
+          720,
+          593,
+          892
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          201,
+          804,
+          591,
+          972
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          232,
+          874,
+          586,
+          968
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          270,
+          912,
+          586,
+          973
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          277,
+          940,
+          589,
+          972
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          134,
+          725,
+          589,
+          907
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          165,
+          872,
+          591,
+          939
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          166,
+          792,
+          590,
+          950
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          211,
+          910,
+          588,
+          969
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          162,
+          816,
+          590,
+          948
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          205,
+          712,
+          590,
+          891
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          133,
+          727,
+          589,
+          886
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          185,
+          937,
+          588,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          203,
+          872,
+          590,
+          967
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          182,
+          912,
+          588,
+          968
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          210,
+          937,
+          587,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          132,
+          49,
+          593,
+          405
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          109,
+          83,
+          593,
+          403,
+          728
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          107,
+          723,
+          590,
+          891
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          186,
+          912,
+          589,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          183,
+          718,
+          591,
+          895
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          236,
+          910,
+          589,
+          968
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          184,
+          873,
+          590,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          270,
+          939,
+          587,
+          969
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          237,
+          871,
+          591,
+          967
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          212,
+          793,
+          590,
+          950
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          206,
+          937,
+          586,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          136,
+          815,
+          589,
+          950
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          187,
+          812,
+          590,
+          948
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          164,
+          910,
+          592,
+          971
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          213,
+          871,
+          590,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          209,
+          712,
+          589,
+          890
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          209,
+          910,
+          589,
+          971
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          272,
+          813,
+          589,
+          949
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          243,
+          937,
+          589,
+          969
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          182,
+          814,
+          591,
+          947
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          212,
+          937,
+          588,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          213,
+          812,
+          591,
+          947
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          180,
+          792,
+          590,
+          949
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          133,
+          49,
+          593,
+          405,
+          727
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          233,
+          813,
+          589,
+          948
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          161,
+          814,
+          590,
+          948
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          161,
+          718,
+          589,
+          893
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          244,
+          911,
+          590,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          205,
+          911,
+          586,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          182,
+          938,
+          587,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          240,
+          937,
+          589,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          136,
+          870,
+          591,
+          967
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          238,
+          712,
+          590,
+          892
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          243,
+          938,
+          590,
+          971
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          244,
+          910,
+          590,
+          970
+        ]
+      },
+      {
+        "label": "bookshelf",
+        "box_2d": [
+          108,
+          482,
+          591,
+          729
+        ]
+      }
+    ]
+  }
+}

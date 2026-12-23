@@ -1,88 +1,88 @@
 {
-  "createdAt": 1787351451755,
+  "createdAt": 1797017985629,
   "book": "2",
   "page": "1",
   "data": {
     "tags": [
       {
-        "label": "Zoe - large red parrot, holding items for sleepover",
+        "label": "Zoe - large red parrot, wearing bunny slippers",
         "box_2d": [
-          118,
-          14,
-          961,
-          400
+          150,
+          30,
+          990,
+          560
         ]
       },
       {
-        "label": "Clara - small green chameleon, welcoming with open arms",
+        "label": "Clara - small green chameleon, dancing happily",
         "box_2d": [
-          536,
-          699,
-          980,
-          932
+          510,
+          710,
+          930,
+          990
         ]
       },
       {
-        "label": "blanket - rolled blue and orange, carried by Zoe",
+        "label": "rolled blanket - blue and orange, held by Zoe",
         "box_2d": [
-          379,
-          239,
-          508,
-          359
+          360,
+          320,
+          530,
+          450
         ]
       },
       {
-        "label": "teddy bear - brown, peeking from Zoe's outfit",
+        "label": "teddy bear - brown, tucked under Zoe's wing",
         "box_2d": [
-          471,
-          172,
-          559,
-          240
+          470,
+          290,
+          540,
+          360
         ]
       },
       {
-        "label": "slippers - pink bunny, worn by Zoe",
+        "label": "bunny slippers - pink, on Zoe's feet",
         "box_2d": [
-          820,
-          145,
+          810,
+          200,
           940,
-          368
+          340
         ]
       },
       {
-        "label": "door - light green, with arched top",
+        "label": "picture frame - purple, hanging on the wall",
         "box_2d": [
-          89,
-          339,
-          777,
-          604
+          140,
+          710,
+          420,
+          900
         ]
       },
       {
-        "label": "framed picture - purple, hanging on the wall",
+        "label": "chameleons in frame - two green chameleons",
         "box_2d": [
-          142,
-          755,
-          451,
-          943
+          160,
+          720,
+          400,
+          890
         ]
       },
       {
-        "label": "chameleon - larger green, in framed picture",
+        "label": "green door - arched, in the background",
         "box_2d": [
-          174,
-          818,
-          419,
-          941
+          25,
+          300,
+          700,
+          680
         ]
       },
       {
-        "label": "chameleon - smaller green, in framed picture",
+        "label": "Zoe's feathers - colorful, on her left wing",
         "box_2d": [
-          239,
-          763,
-          431,
-          864
+          360,
+          50,
+          650,
+          310
         ]
       }
     ]

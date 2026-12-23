@@ -1,0 +1,97 @@
+{
+  "createdAt": 1786377703321,
+  "data": {
+    "tags": [
+      {
+        "label": "Zoe",
+        "box_2d": [
+          203,
+          439,
+          874,
+          672
+        ]
+      },
+      {
+        "label": "Clara",
+        "box_2d": [
+          564,
+          245,
+          804,
+          497
+        ]
+      },
+      {
+        "label": "tilting bookshelf",
+        "box_2d": [
+          75,
+          469,
+          563,
+          755
+        ]
+      },
+      {
+        "label": "book held by Zoe",
+        "box_2d": [
+          604,
+          358,
+          804,
+          499
+        ]
+      },
+      {
+        "label": "falling book with apples",
+        "box_2d": [
+          298,
+          467,
+          435,
+          584
+        ]
+      },
+      {
+        "label": "falling orange book",
+        "box_2d": [
+          232,
+          590,
+          355,
+          698
+        ]
+      },
+      {
+        "label": "falling red book",
+        "box_2d": [
+          108,
+          699,
+          250,
+          796
+        ]
+      },
+      {
+        "label": "falling book with buttons",
+        "box_2d": [
+          316,
+          747,
+          442,
+          836
+        ]
+      },
+      {
+        "label": "falling green book",
+        "box_2d": [
+          591,
+          856,
+          725,
+          930
+        ]
+      },
+      {
+        "label": "falling purple book",
+        "box_2d": [
+          587,
+          686,
+          715,
+          820
+        ]
+      }
+    ]
+  }
+}
