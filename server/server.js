@@ -41,7 +41,7 @@ const corsOptions = {
         'https://talemate.cs.vt.edu:3004',
         'https://talemate.cs.vt.edu:5004'
     ],
-    methods: ['GET', 'POST', 'OPTIONS'],
+    methods: ['GET', 'POST', 'DELETE', 'OPTIONS'],
     credentials: true
   };
 
