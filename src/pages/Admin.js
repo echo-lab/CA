@@ -25,9 +25,21 @@ const streamOf = (name) => {
 };
 const WHEN = (ms) => new Date(ms).toLocaleString();
 
+// Plain names for the raw roster keys and log streams. Anything not listed is
+// shown under its own key, since the roster file can hold extra hand-added fields.
+const FIELD_LABELS = { user_id: 'Participant ID', parent: 'Parent', child: 'Child', 'parent-figure': 'Parent figure' };
+const TYPE_LABELS = { events: 'Events', questions: 'Questions', transcript: 'Transcript', sessions: 'Sessions', other: 'Other' };
+const EXPORTS = [
+  { type: 'sessions', path: '/api/study-log/download-sessions', file: 'sessions.csv', about: 'One row per reading session: book, start and end time, pages reached.' },
+  { type: 'transcript', path: '/api/study-log/download/transcript', file: 'transcript-logs.csv', about: 'What was said, and which line was expected.' },
+  { type: 'questions', path: '/api/study-log/download/questions', file: 'questions-logs.csv', about: 'Questions asked and the answers given.' },
+  { type: 'events', path: '/api/study-log/download/events', file: 'events-logs.csv', about: 'Detailed activity log: line changes, manual interventions, timing.' },
+];
+const hint = { fontSize: 13, color: '#666', margin: '0 0 10px' };
+
 // Toggleable chips. Multi-select on purpose: picking questions and transcript
 // shows both, rather than the last one clicked.
-function FilterRow({ label, options, picked, onToggle }) {
+function FilterRow({ label, options, picked, onToggle, labels = {} }) {
   if (options.length === 0) return null;
   return (
     <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 6, marginBottom: 6 }}>
@@ -44,7 +56,7 @@ function FilterRow({ label, options, picked, onToggle }) {
               background: on ? '#0d6efd' : '#fff',
               color: on ? '#fff' : '#333',
             }}
-          >{opt}</button>
+          >{labels[opt] || opt}</button>
         );
       })}
     </div>
@@ -62,7 +74,8 @@ function BookCircle({ bookId, finished, title }) {
       style={{
         display: 'inline-block', width: 22, height: 22, lineHeight: '22px', borderRadius: '50%',
         margin: 1, textAlign: 'center', fontSize: 12, fontWeight: 600,
-        background: finished ? '#198754' : '#ffc107', color: finished ? '#fff' : '#000',
+        background: finished ? '#198754' : '#fff', color: finished ? '#fff' : '#000',
+        boxShadow: finished ? 'none' : 'inset 0 0 0 2px #e09b00',
       }}
     >{bookId}</span>
   );
@@ -79,27 +92,47 @@ function DailyReading({ roster, progress, th, td }) {
     return d;
   });
 
+  const today = new Date().toDateString();
+  const shade = (d) => (d.toDateString() === today ? { background: '#eef4ff' } : {});
+  const ids = roster.map((r) => r?.user_id ?? r);
+  const notFinished = ids.filter((id) => !(progress[id] || [])
+    .some((s) => s.finished && new Date(s.startedAt).toDateString() === today));
+
   return (
     <>
-      <h3 style={{ marginTop: 36 }}>Daily reading</h3>
-      <div style={{ fontSize: 13, marginBottom: 8 }}>
-        <div><BookCircle bookId="#" finished /> finished <BookCircle bookId="#" finished={false} /> started, not finished &nbsp;– not opened</div>
-        {bookInfo.map((b) => <div key={b.id}>{b.id}: {b.title}</div>)}
+      <h3 style={{ marginTop: 28 }}>Daily reading</h3>
+      {ids.length > 0 && (
+        <p style={{ margin: '0 0 10px' }}>
+          <strong>Today: {ids.length - notFinished.length} of {ids.length} participants finished a book.</strong>
+          {notFinished.length > 0 && <> Not yet: {notFinished.join(', ')}</>}
+        </p>
+      )}
+      <div style={{ fontSize: 13, marginBottom: 10 }}>
+        <div>
+          <BookCircle bookId="#" finished /> finished &nbsp; <BookCircle bookId="#" finished={false} /> started, not finished &nbsp; – no book opened
+        </div>
+        <div style={{ color: '#666' }}>
+          The number is the book. Hover over a circle for times.
+          {bookInfo.map((b) => <div key={b.id}>{b.id} = {b.title}</div>)}
+        </div>
       </div>
       <button className="btn btn-sm btn-outline-secondary" style={{ marginRight: 8 }}
-        onClick={() => setDaysBack(daysBack + DAYS_SHOWN)}>Earlier</button>
+        onClick={() => setDaysBack(daysBack + DAYS_SHOWN)}>← Previous {DAYS_SHOWN} days</button>
       <button className="btn btn-sm btn-outline-secondary" disabled={daysBack === 0}
-        onClick={() => setDaysBack(daysBack - DAYS_SHOWN)}>Later</button>
+        onClick={() => setDaysBack(daysBack - DAYS_SHOWN)}>Next {DAYS_SHOWN} days →</button>
       <div style={{ overflowX: 'auto', marginTop: 8 }}>
         <table style={{ width: '100%', borderCollapse: 'collapse' }}>
           <thead><tr>
             <th style={th}>Participant</th>
             {days.map((d) => (
-              <th key={d.toDateString()} style={{ ...th, textAlign: 'center' }}>
+              <th key={d.toDateString()} style={{ ...th, textAlign: 'center', ...shade(d) }}>
+                <div style={{ fontWeight: 400, color: '#666' }}>
+                  {d.toDateString() === today ? 'Today' : d.toLocaleDateString(undefined, { weekday: 'short' })}
+                </div>
                 {d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}
               </th>
             ))}
-            <th style={th}>Finished</th>
+            <th style={th}>Days with a finished book</th>
           </tr></thead>
           <tbody>
             {roster.map((r) => {
@@ -110,7 +143,7 @@ function DailyReading({ roster, progress, th, td }) {
                 <tr key={id}>
                   <td style={td}>{id}</td>
                   {byDay.map((sessions, i) => (
-                    <td key={days[i].toDateString()} style={{ ...td, textAlign: 'center' }}>
+                    <td key={days[i].toDateString()} style={{ ...td, textAlign: 'center', ...shade(days[i]) }}>
                       {sessions.length === 0 ? '–' : [...new Set(sessions.map((s) => s.bookId))].sort().map((bookId) => {
                         const opened = sessions.filter((s) => s.bookId === bookId);
                         const lines = opened.map((s) =>
@@ -123,7 +156,7 @@ function DailyReading({ roster, progress, th, td }) {
                     </td>
                   ))}
                   <td style={{ ...td, whiteSpace: 'nowrap' }}>
-                    {byDay.filter((sessions) => sessions.some((s) => s.finished)).length} of {DAYS_SHOWN} days
+                    {byDay.filter((sessions) => sessions.some((s) => s.finished)).length} of {DAYS_SHOWN}
                   </td>
                 </tr>
               );
@@ -284,9 +317,11 @@ export default function Admin() {
       </div>
       {error && <p style={{ color: '#b00' }}>{error}</p>}
 
-      <h3 style={{ marginTop: 28 }}>Participants ({roster.length})</h3>
+      {progress && <DailyReading roster={roster} progress={progress} th={th} td={td} />}
+
+      <h3 style={{ marginTop: 36 }}>Participants ({roster.length})</h3>
       <table style={{ width: '100%', borderCollapse: 'collapse' }}>
-        <thead><tr>{columns.map((c) => <th key={c} style={th}>{c}</th>)}<th style={th} /></tr></thead>
+        <thead><tr>{columns.map((c) => <th key={c} style={th}>{FIELD_LABELS[c] || c}</th>)}<th style={th} /></tr></thead>
         <tbody>
           {roster.map((r) => (
             <tr key={r.user_id}>
@@ -300,34 +335,38 @@ export default function Admin() {
         </tbody>
       </table>
 
-      <form onSubmit={addParticipant} style={{ marginTop: 16 }}>
-        {['user_id', 'parent', 'child', 'parent-figure'].map((f) => (
-          <input
-            key={f} style={input} placeholder={f} value={newRow[f]}
-            onChange={(e) => setNewRow({ ...newRow, [f]: e.target.value })}
-            required={f === 'user_id'}
-          />
+      <form onSubmit={addParticipant} style={{ marginTop: 16, display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', gap: 6 }}>
+        {Object.entries(FIELD_LABELS).map(([f, label]) => (
+          <label key={f} style={{ fontSize: 12, color: '#666' }}>
+            {label}{f === 'user_id' ? ' (required)' : ''}<br />
+            <input
+              style={input} value={newRow[f]}
+              onChange={(e) => setNewRow({ ...newRow, [f]: e.target.value })}
+              required={f === 'user_id'}
+            />
+          </label>
         ))}
-        <button className="btn btn-primary" type="submit">Add</button>
+        <button className="btn btn-primary" type="submit">Add participant</button>
       </form>
 
-      {progress && <DailyReading roster={roster} progress={progress} th={th} td={td} />}
-
-      <h3 style={{ marginTop: 36 }}>Combined exports</h3>
-      {['events', 'transcript', 'questions'].map((s) => (
-        <button key={s} className="btn btn-outline-secondary" style={{ marginRight: 8 }}
-          onClick={() => download(`/api/study-log/download/${s}`, `${s}-logs.csv`)}>{s}.csv</button>
+      <h3 style={{ marginTop: 36 }}>Download data</h3>
+      <p style={hint}>Each file combines all participants.</p>
+      {EXPORTS.map((x) => (
+        <div key={x.type} style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 8, fontSize: 13 }}>
+          <button className="btn btn-sm btn-outline-secondary" style={{ width: 110, flexShrink: 0 }}
+            onClick={() => download(x.path, x.file)}>{TYPE_LABELS[x.type]}</button>
+          <span>{x.about}</span>
+        </div>
       ))}
-      <button className="btn btn-outline-secondary"
-        onClick={() => download('/api/study-log/download-sessions', 'sessions.csv')}>sessions.csv</button>
 
-      <h3 style={{ marginTop: 36 }}>
-        Log files ({visibleFiles.length}{visibleFiles.length !== files.length ? ` of ${files.length}` : ''})
-      </h3>
+      <details style={{ margin: '24px 0 40px' }}>
+      <summary style={{ cursor: 'pointer', fontWeight: 600, marginBottom: 12 }}>
+        Individual log files ({visibleFiles.length}{visibleFiles.length !== files.length ? ` of ${files.length}` : ''})
+      </summary>
 
       <div style={{ marginBottom: 12 }}>
         <FilterRow label="Participant" options={idOptions} picked={pickedIds} onToggle={toggle(setPickedIds)} />
-        <FilterRow label="Type" options={typeOptions} picked={pickedTypes} onToggle={toggle(setPickedTypes)} />
+        <FilterRow label="Type" options={typeOptions} picked={pickedTypes} onToggle={toggle(setPickedTypes)} labels={TYPE_LABELS} />
         {(pickedIds.length > 0 || pickedTypes.length > 0) && (
           <button className="btn btn-sm btn-link" style={{ padding: 0 }}
             onClick={() => { setPickedIds([]); setPickedTypes([]); }}>
@@ -337,11 +376,12 @@ export default function Admin() {
       </div>
 
       <table style={{ width: '100%', borderCollapse: 'collapse' }}>
-        <thead><tr><th style={th}>Participant</th><th style={th}>File</th><th style={th}>Size</th><th style={th}>Modified</th><th style={th} /></tr></thead>
+        <thead><tr><th style={th}>Participant</th><th style={th}>Type</th><th style={th}>File</th><th style={th}>Size</th><th style={th}>Modified</th><th style={th} /></tr></thead>
         <tbody>
           {visibleFiles.map((f) => (
             <tr key={f.file}>
               <td style={td}>{f.participant || '—'}</td>
+              <td style={td}>{TYPE_LABELS[streamOf(f.file)]}</td>
               <td style={td}>{f.file}</td>
               <td style={td}>{KB(f.bytes)}</td>
               <td style={td}>{WHEN(f.modified)}</td>
@@ -354,12 +394,13 @@ export default function Admin() {
             </tr>
           ))}
           {visibleFiles.length === 0 && (
-            <tr><td style={td} colSpan={5}>
+            <tr><td style={td} colSpan={6}>
               {files.length === 0 ? 'No log files yet.' : 'No files match these filters.'}
             </td></tr>
           )}
         </tbody>
       </table>
+      </details>
     </div>
   );
 }
